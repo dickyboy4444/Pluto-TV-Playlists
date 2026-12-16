@@ -2848,6 +2848,11 @@
 3. Le violeur des stades</desc>
         <icon src="https://images.pluto.tv/series/67f92ba01426f2773e58cd83/tile_1776244681952.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
+    <programme channel="5f914f4b36d67d0007a91a04" start="20261216191904 +0000" stop="20261216200735 +0000">
+        <title>Crimes sur le vif</title>
+        <desc>Blanca Valdez est tuée sur son lieu de travail. La vidéosurveillance montre ses derniers instants.</desc>
+        <icon src="https://images.pluto.tv/series/68921424df1220b5353b7079/tile_1774606703103.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
     <programme channel="611e6a9b4bb5790007a6f0f8" start="20261216144238 +0000" stop="20261216150827 +0000">
         <title>Draculito mon saigneur</title>
         <desc>Des rockeurs monstres hypnotisent la ville avec leur musique.</desc>
@@ -7867,6 +7872,11 @@
         <title>Sex Therapy</title>
         <desc>Trois accros du sexe suivent un programme en 12 étapes, à New York, pour s'en sortir.</desc>
         <icon src="https://images.pluto.tv/series/5ffc496eac600d00143abfb3/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="67b4b2d976a934282e92d71c" start="20261216232306 +0000" stop="20261217011306 +0000">
+        <title>48 Heures</title>
+        <desc>Un inspecteur de police doit retrouver un tueur. Ce dernier est à la recherche d'un butin. Le policier fait libérer Hammond, un gangster excentrique, qui connait l'existence du magot.</desc>
+        <icon src="https://images.pluto.tv/series/6020f01287be07001a2a06ca/tile_1785414601654.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="6823648580b2665220d9e69a" start="20261216183053 +0000" stop="20261216190053 +0000">
         <title>Ciné 666 by Pluto TV</title>
@@ -16714,6 +16724,11 @@ de la ville.</desc>
         <desc>Snooker 900 is the new fast, 15-minute version of snooker. It features legends like Jimmy White and showcases top amateurs, juniors, women, and disabled players.</desc>
         <icon src="https://images.pluto.tv/series/69172310f17cb9c145a81039/tile_1786097639950.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
+    <programme channel="66fd35e44ca31f0008060b77" start="20261217060000 +0000" stop="20261217113000 +0000">
+        <title>Snooker 900</title>
+        <desc>Snooker 900 is the new fast, 15-minute version of snooker. It features legends like Jimmy White and showcases top amateurs, juniors, women, and disabled players.</desc>
+        <icon src="https://images.pluto.tv/series/69172310f17cb9c145a81039/tile_1786097639950.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
     <programme channel="671643fc5534bb00089187ad" start="20261216190000 +0000" stop="20261217000000 +0000">
         <title>Darts</title>
         <desc>Series 15: Week 7, Group A Day Three.</desc>
@@ -22196,6 +22211,11 @@ de la ville.</desc>
         <title>Snooker 900</title>
         <desc>Snooker 900 is the new fast, 15-minute version of snooker. It features legends like Jimmy White and showcases top amateurs, juniors, women, and disabled players.</desc>
         <icon src="https://images.pluto.tv/series/69172310f17cb9c145a81039/tile_1786097639950.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="66fd35e44ca31f0008060b77" start="20261217113000 +0000" stop="20261217150000 +0000">
+        <title>Snooker 900</title>
+        <desc>Live Snooker 900, une version innovante, rapide et palpitante du billard ! Chaque semaine, des joueurs légendaires s'affrontent dans des tournois captivants.</desc>
+        <icon src="https://images.pluto.tv/series/69712b00b06fa36c2ba2cfc4/tile_1785525363873.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="671643fc5534bb00089187ad" start="20261217024300 +0000" stop="20261217031300 +0000">
         <title>International Pairs Week Bullseye Challenge</title>
@@ -27738,6 +27758,11 @@ Nobita en a assez que tout le monde soit en colère contre lui. Doraemon lui don
         <desc>Series 15: Week 7, Group A Day Three.</desc>
         <icon src="https://images.pluto.tv/series/67e2e1dee8cf62654291facf/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
+    <programme channel="671643fc5534bb00089187ad" start="20261217130000 +0000" stop="20261217180000 +0000">
+        <title>Darts</title>
+        <desc>Women's Week 7: Group C, Day One.</desc>
+        <icon src="https://images.pluto.tv/series/67e2e1dee8cf62654291facf/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
     <programme channel="678f891a3de7c8cf94765b01" start="20261217053245 +0000" stop="20261217074911 +0000">
         <title>Il était une fois Franck Dubosc</title>
         <desc>L’humoriste revient sur sa propre histoire avec humour, tendresse et un brin de nostalgie. Entre confessions sincères, souvenirs d’enfance et clins d’œil à ses personnages cultes, Franck Dubosc se raconte sans artifice… mais toujours avec panache.</desc>
@@ -29612,6 +29637,11 @@ Nobita en a assez que tout le monde soit en colère contre lui. Doraemon lui don
         <title>The Fighting Temptations</title>
         <desc>Cuba Gooding, Jr., qui a gagné un  Oscar®, incarne Darrin Hill, un cadre new-yorkais qui retourne dans sa ville natale pour réclamer l'héritage que lui a laissé sa tante.</desc>
         <icon src="https://images.pluto.tv/series/6020f00e87be07001a2a0692/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="67b4b2d976a934282e92d71c" start="20261217153848 +0000" stop="20261217172245 +0000">
+        <title>American Dreamer</title>
+        <desc>Un professeur sans le sou achète une maison de rêve à prix cassé, mais découvre qu'il doit cohabiter avec l'ancienne propriétaire excentrique qui refuse de partir.</desc>
+        <icon src="https://images.pluto.tv/series/67a346289a098f00146e7e05/tile_1785849121515.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="6823648580b2665220d9e69a" start="20261217104208 +0000" stop="20261217111208 +0000">
         <title>Ciné 666 by Pluto TV</title>
