@@ -3376,6 +3376,11 @@
         <desc>Cozy up to the special edition fireplace, just in time for the Holidays. The soft crackling of burning wood will turn your home into a calming retreat.</desc>
         <icon src="https://images.pluto.tv/series/6729007de1038900137f5401/tile_1730740350189.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
+    <programme channel="5be1c0d81843b56328bc3fba" start="20261217133115 +0000" stop="20261217153400 +0000">
+        <title>Crackling Fireplace</title>
+        <desc>Cozy up to the special edition fireplace, just in time for the Holidays. The soft crackling of burning wood will turn your home into a calming retreat.</desc>
+        <icon src="https://images.pluto.tv/series/6729007de1038900137f5401/tile_1730740350189.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
     <programme channel="5cb5cfe5caf83414128f209e" start="20261217082455 +0000" stop="20261217101244 +0000">
         <title>Zwei Brüder</title>
         <desc>In der Nähe des Rhein-Main-Donau-Kanals wird die Leiche des Hafenarbeiters Robert Hessler gefunden. Für Peter und Elise sieht das zunächst nach einem reinen Routinefall aus.</desc>
@@ -12177,7 +12182,7 @@ Bei Talk?Now! siehst du Talks und Videopdcasts rund um die Uhr aus allen Bereich
         <icon src="https://images.pluto.tv/series/6a8305d8099657513d8601e1/tile_1786971609111.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="685136fb33a52de120bbb086" start="20261217122023 +0000" stop="20261217131059 +0000">
-        <title>Are You The One? - weltweite Ausgabe</title>
+        <title>Are You The One?</title>
         <desc>Als sich die Singles auf einer Party austoben, droht die Eifersucht ein Pärchen daran zu hindern, auf ihr Date zu gehen. Frustration kommt auf, als das Haus feststellt, dass nur eines der stärksten Pärchen perfekt zueinanderpasst.</desc>
         <icon src="https://images.pluto.tv/series/6afc37fc5f4eb7a5e585dabf/tile_1794914357739.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
@@ -12435,6 +12440,11 @@ Bei Talk?Now! siehst du Talks und Videopdcasts rund um die Uhr aus allen Bereich
         <title>Girls Club - Vorsicht Bissig 2!</title>
         <desc>Die Plastics sind zurück! In der Fortsetzung des Hits Mean Girls ist die Clique noch modischer, lustiger und wilder als je zuvor!</desc>
         <icon src="https://images.pluto.tv/series/61b9b6d64b12ef001493d44c/tile_1779320526731.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="5c5c3b948002db3c3e0b262e" start="20261217171040 +0000" stop="20261217191553 +0000">
+        <title>Footloose (1984)</title>
+        <desc>In einer spießigen Kleinstadt im Mittleren Westen rebelliert ein junger Kerl gegen das dort geltende Tanz- und Spaßverbot.</desc>
+        <icon src="https://images.pluto.tv/series/660457a4e2d564001359bb26/tile_1784040481941.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="5cb5d043a461406ffe3fb2de" start="20261217121634 +0000" stop="20261217130634 +0000">
         <title>Hanna – Folge deinem Herzen: Folge 017</title>
@@ -19629,15 +19639,10 @@ Wohnen, Reisen, Mode und Gesundheit.</desc>
         <desc>In einer spießigen Kleinstadt im Mittleren Westen rebelliert ein junger Kerl gegen das dort geltende Tanz- und Spaßverbot.</desc>
         <icon src="https://images.pluto.tv/series/660457a4e2d564001359bb26/tile_1784040481941.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="5c5c3b948002db3c3e0b262e" start="20261217191553 +0000" stop="20261217215521 +0000">
-        <title>In meinem Himmel</title>
-        <desc>Von dem mit dem OSCAR® ausgezeichneten* Regisseur Peter Jackson stammt diese außergewöhnliche Geschichte über das Leben eines Mädchens - und alles, was danach kam.</desc>
-        <icon src="https://images.pluto.tv/series/6a8c4e620c0818ddd3dfe831/tile_1787580004007.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="5c5c3b948002db3c3e0b262e" start="20261217215521 +0000" stop="20261217234547 +0000">
-        <title>Stephen King's Thinner</title>
-        <desc>Ein 109-jähriger Roma belegt sein Opfer mit dem schrecklichen Fluch. Der Gepeinigte frisst sich fast zu Tode, um nicht zu verschwinden. Aber die Zeit läuft und bringt solche Qualen, dass der Tod fast das geringere Übel scheint.</desc>
-        <icon src="https://images.pluto.tv/series/6aabc292c13ead62202fdd25/tile_1789642006325.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    <programme channel="5c5c3b948002db3c3e0b262e" start="20261217191553 +0000" stop="20261217210000 +0000">
+        <title>Pluto TV Movies</title>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/5c5c3b948002db3c3e0b262e/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
     <programme channel="5cb5d043a461406ffe3fb2de" start="20261217162834 +0000" stop="20261217171834 +0000">
         <title>Hanna – Folge deinem Herzen: Folge 022</title>
@@ -19659,15 +19664,10 @@ Wohnen, Reisen, Mode und Gesundheit.</desc>
         <desc>Alexandra interpretiert den Moment zwischen Hanna und Maximilian falsch und beschließt eifersüchtig, um Maximilian zu kämpfen. Sie ergattert den Job als Marketingleiterin von Castell Cuisine.</desc>
         <icon src="https://images.pluto.tv/series/5cff72501462a9ddb5cbdfa0/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="5cb5d043a461406ffe3fb2de" start="20261217194834 +0000" stop="20261217203834 +0000">
-        <title>Hanna – Folge deinem Herzen: Folge 026</title>
-        <desc>Hanna ist fassungslos, dass Alexandra ihren Job gekündigt hat, um in Maximilians Nähe zu sein. Beide bezichtigen sich, ihre Freundschaft verraten zu haben, beschließen dann aber erneut, sich auf privater Ebene von Maximilian fern zu halten.</desc>
-        <icon src="https://images.pluto.tv/series/5cff72501462a9ddb5cbdfa0/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="5cb5d043a461406ffe3fb2de" start="20261217203834 +0000" stop="20261217212834 +0000">
-        <title>Hanna – Folge deinem Herzen: Folge 027</title>
-        <desc>Hanna sagt zu, die Tauffeier für David auszurichten. Sie ahnt nicht, dass Alexandra ihr nicht helfen kann, weil sie bereits einer Geschäftsreise mit Maximilian zugestimmt hat. Hanna unterdrückt ihre Eifersucht und will ihrer Freundin vertrauen.</desc>
-        <icon src="https://images.pluto.tv/series/5cff72501462a9ddb5cbdfa0/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    <programme channel="5cb5d043a461406ffe3fb2de" start="20261217194834 +0000" stop="20261217210000 +0000">
+        <title>Telenovela ZDF</title>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/5cb5d043a461406ffe3fb2de/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
     <programme channel="5dc287ce3086a20009f5024c" start="20261217153733 +0000" stop="20261217173533 +0000">
         <title>#Roxy</title>
@@ -19679,10 +19679,10 @@ Wohnen, Reisen, Mode und Gesundheit.</desc>
         <desc>Kacey ist Food-Bloggerin mit einer riesigen Fangemeinde. Das Angebot, ein Kochbuch zu schreiben, kann sie nicht ablehnen. Das Problem: Sie kann gar nicht kochen. Mithilfe des hübschen Kochs Gavin und einer Prise Chemie findet sie das Rezept zum Erfolg.</desc>
         <icon src="https://images.pluto.tv/series/67e3e103e680c6d5f66bf9e2/tile_1778873046879.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="5dc287ce3086a20009f5024c" start="20261217191716 +0000" stop="20261217212116 +0000">
-        <title>How To Be A Latin Lover</title>
-        <desc>Nachdem der alternde Latin Lover Maximo plötzlich von der älteren Frau, die er wegen ihres Geldes geheiratet hat, rausgeschmissen wird, zieht er zu seiner entfremdeten Tochter Sara und deren 10-jährigem Sohn Hugo.</desc>
-        <icon src="https://images.pluto.tv/series/623b374bd163000013928762/tile_1779217921410.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    <programme channel="5dc287ce3086a20009f5024c" start="20261217191716 +0000" stop="20261217210000 +0000">
+        <title>Pluto TV Romance</title>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/5dc287ce3086a20009f5024c/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
     <programme channel="5dde47b63585b500099f74ec" start="20261217153707 +0000" stop="20261217171805 +0000">
         <title>Robinson Crusoe</title>
@@ -19694,15 +19694,10 @@ Wohnen, Reisen, Mode und Gesundheit.</desc>
         <desc>Elvis spielt einen Karate-Biker, der als Handlanger auf dem Rummelplatz angeheuert wird.</desc>
         <icon src="https://images.pluto.tv/series/6041ea1fe7c979001a897f63/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="5dde47b63585b500099f74ec" start="20261217191205 +0000" stop="20261217231505 +0000">
-        <title>Krieg Und Frieden</title>
-        <desc>Die persönlichen Geschichten vieler Figuren, Liebesaffären und Philosophien sind Fäden in diesem gewaltigen und komplexen Wandteppich, der Russland während Napoleons Invasion zu Beginn des 18. Jahrhunderts darstellt.</desc>
-        <icon src="https://images.pluto.tv/series/64c39fbc74cd18001a8b6e30/tile_1779147721481.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="5dde47b63585b500099f74ec" start="20261217231505 +0000" stop="20261218010305 +0000">
-        <title>Warlock - Satans Sohn kehrt zurück</title>
-        <desc>Der böse Warlock ist zurückgekehrt und sucht sechs magische Runensteine, um Satan zu beschwören. Doch eine Gruppe mächtiger Druiden weiß von dem finsteren Plan, und nun liegt es an ihnen, den Warlock zu besiegen und das Armageddon abzuwehren.</desc>
-        <icon src="https://images.pluto.tv/series/64ef4b642daa2c0013255856/tile_1778622481256.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    <programme channel="5dde47b63585b500099f74ec" start="20261217191205 +0000" stop="20261217210000 +0000">
+        <title>Pluto TV Kultfilme</title>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/5dde47b63585b500099f74ec/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
     <programme channel="5e7de99bc5200300072e971a" start="20261217164721 +0000" stop="20261217173855 +0000">
         <title>Sanctuary: Römischer Friede</title>
@@ -19719,25 +19714,10 @@ Wohnen, Reisen, Mode und Gesundheit.</desc>
         <desc>Will und Dr. Magnus erwachen eines morgens in einer Traumwelt. Sie sind Nachbarn und leben ein völlig anderes Leben. Beide wissen, dass etwas nicht stimmt. Doch können sie der Traumwelt entfliehen?</desc>
         <icon src="https://images.pluto.tv/series/5e7df5544f626f001a4b4310/tile_1790144641739.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="5e7de99bc5200300072e971a" start="20261217191441 +0000" stop="20261217191541 +0000">
-        <title>Alle Folgen immer hier ab 20:15 Uhr</title>
-        <desc>Sanctuary ist eine Organisation, die im Verborgenen, unerklärlichen Phänomenen nachgeht und übernatürliche Lebewesen ausfindig macht. Die spannenden und übersinnlichen Abenteuer des Sanctuary könnt ihr jeden Abend ab 22 Uhr auf Pluto TV verfolgen.</desc>
-        <icon src="https://images.pluto.tv/series/6ab4fdfa6d62a56d3b8405aa/tile_1790246579681.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="5e7de99bc5200300072e971a" start="20261217191541 +0000" stop="20261217200238 +0000">
-        <title>Sanctuary: Die Heimkehr</title>
-        <desc>Während Dr. Magnus sich mit zwei geflügelten Abnormen auseinandersetzen muss, die ihr verschiedene Geschichten auftischen, weshalb sie Geld und Diamanten benötigen, ist Will in Monrovia.</desc>
-        <icon src="https://images.pluto.tv/series/5e7df5544f626f001a4b4310/tile_1790144641739.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="5e7de99bc5200300072e971a" start="20261217200238 +0000" stop="20261217204938 +0000">
-        <title>Sanctuary: Tod auf dem Eisbrecher</title>
-        <desc>Das Sanctuary-Team eilt zu einem schiffbrüchigen Eisbrecher, der Abnorme an Board hatte. Bei der Ankunft zeigt sich jedoch, dass die Crew mitsamt Abnormen getötet wurde.</desc>
-        <icon src="https://images.pluto.tv/series/5e7df5544f626f001a4b4310/tile_1790144641739.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="5e7de99bc5200300072e971a" start="20261217204938 +0000" stop="20261217213631 +0000">
-        <title>Sanctuary: Das Lied der Erlösung</title>
-        <desc>Nachdem Abby mit dem Virus eines unbekannten Abnormen infiziert wurde, verwandelt sie sich unkontrolliert in verschiedene Monster. Dr. Helen Magnus kann die Transformationen nicht stoppen...</desc>
-        <icon src="https://images.pluto.tv/series/5e7df5544f626f001a4b4310/tile_1790144641739.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    <programme channel="5e7de99bc5200300072e971a" start="20261217191441 +0000" stop="20261217210000 +0000">
+        <title>Sanctuary</title>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/5e7de99bc5200300072e971a/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
     <programme channel="60ed498c4248a400077c0b9d" start="20261217164737 +0000" stop="20261217173437 +0000">
         <title>The 4400: Wer ist Tom Baldwin?</title>
@@ -19754,10 +19734,10 @@ Wohnen, Reisen, Mode und Gesundheit.</desc>
         <desc>Shawn leidet unter der Geisteskrankheit, mit der ihn Daniel Armand infiziert hat. Tom und Diana müssen ihn hilflos die Psychiatrie bringen. Isabell versucht ihn mit allen Mitteln zu retten und sinnt nach Rache an der Nova-Gruppe.</desc>
         <icon src="https://images.pluto.tv/series/61702280829284001a9352bb/tile_1767637442174.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="60ed498c4248a400077c0b9d" start="20261217190837 +0000" stop="20261217210045 +0000">
-        <title>Zum Mars oder zu Dir?</title>
-        <desc>Die schönste Liebesgeschichte des Universums! Weltraum-Fan Alex meldet sich freiwillig für eine Mars-Mission. Doch dann lernt er die bezaubernde Daisy kennen – und muss sich entscheiden …</desc>
-        <icon src="https://images.pluto.tv/series/6ac7575b9abe27364c503961/tile_1791448924048.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    <programme channel="60ed498c4248a400077c0b9d" start="20261217190837 +0000" stop="20261217210000 +0000">
+        <title>Pluto TV Sci-Fi</title>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/60ed498c4248a400077c0b9d/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
     <programme channel="6152ee71bf99590007893a11" start="20261217163223 +0000" stop="20261217172556 +0000">
         <title>Star Trek: The Next Generation</title>
@@ -19774,15 +19754,10 @@ Wohnen, Reisen, Mode und Gesundheit.</desc>
         <desc>Data beginnt einen Wettlauf mit der Zeit, um eine menschliche Kolonie vor Außerirdischen zu retten.</desc>
         <icon src="https://images.pluto.tv/series/697a0850cd24a9501e1b3b61/tile_1785359161578.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="6152ee71bf99590007893a11" start="20261217191305 +0000" stop="20261217200926 +0000">
-        <title>Star Trek: Deep Space Nine: Der Parasit</title>
-        <desc>Auf einem schwer beschädigten Schiff findet die Besatzung der DS9 als einzige Überlebende die Polizistin Ty Kajada. Sie sollte den Schwerverbrecher Rao Vantika bewachen.</desc>
-        <icon src="https://images.pluto.tv/series/65cf176892556900136d78ac/tile_1793034361518.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="6152ee71bf99590007893a11" start="20261217200926 +0000" stop="20261217210547 +0000">
-        <title>Star Trek: Deep Space Nine: Chula – Das Spiel</title>
-        <desc>Zum ersten Mal soll eine Delegation von Wadi aus dem Gamma-Quadranten auf Deep Space Nine empfangen werden. Doch die Fremden wollen sofort zum Spielen in Quarks Casino.</desc>
-        <icon src="https://images.pluto.tv/series/65cf176892556900136d78ac/tile_1793034361518.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    <programme channel="6152ee71bf99590007893a11" start="20261217191305 +0000" stop="20261217210000 +0000">
+        <title>Pluto TV Star Trek</title>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/6152ee71bf99590007893a11/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
     <programme channel="615c1e5ce3039400070a0547" start="20261217145000 +0000" stop="20261217173600 +0000">
         <title>The Floating Castle - Festung der Samurai</title>
@@ -19794,10 +19769,10 @@ Wohnen, Reisen, Mode und Gesundheit.</desc>
         <desc>Ein gutherziger Mann wird versehentlich zum Weihnachtsmann und muss das Fest retten.</desc>
         <icon src="https://images.pluto.tv/series/6b180338df7cf9bc9cb913d9/tile_1796735816756.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="615c1e5ce3039400070a0547" start="20261217191400 +0000" stop="20261217211700 +0000">
-        <title>Das etruskische Lächeln</title>
-        <desc>Ein kranker Schotte reist für eine Therapie zu seinem entfremdeten Sohn.</desc>
-        <icon src="https://images.pluto.tv/series/6b1b4cbb65253cd875916444/tile_1796951228618.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    <programme channel="615c1e5ce3039400070a0547" start="20261217191400 +0000" stop="20261217210000 +0000">
+        <title>MOVIEDOME</title>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/615c1e5ce3039400070a0547/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
     <programme channel="622f487722d9d400075f74dd" start="20261217162355 +0000" stop="20261217172255 +0000">
         <title>Ein Engel auf Erden: Weihnachtsmann in Nöten</title>
@@ -19814,15 +19789,10 @@ Wohnen, Reisen, Mode und Gesundheit.</desc>
         <desc>Ein Landarzt weigert sich, arbeitet sich fast zu Tode, weigert sich aber, kürzer zu treten.</desc>
         <icon src="https://images.pluto.tv/series/6229c394ad8640001a45ff4e/tile_1775116801269.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="622f487722d9d400075f74dd" start="20261217191855 +0000" stop="20261217201655 +0000">
-        <title>Ein Engel auf Erden: Revanche</title>
-        <desc>Als ein Anwalt seinen wegen Diebstahls angeklagten Freund verteidigt, gerät er mit der Bezirksstaatsanwältin aneinander.</desc>
-        <icon src="https://images.pluto.tv/series/6229c394ad8640001a45ff4e/tile_1775116801269.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="622f487722d9d400075f74dd" start="20261217201655 +0000" stop="20261217211355 +0000">
-        <title>Ein Engel auf Erden: Veränderungen</title>
-        <desc>Mark kehrt nach Oakland zurück, um den Polizeidienst wieder aufzunehmen und wird mit seinem alten Partner vereint. Er muss jedoch feststellen, dass in seinem alten Viertel der Rassenhass tobt.</desc>
-        <icon src="https://images.pluto.tv/series/6229c394ad8640001a45ff4e/tile_1775116801269.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    <programme channel="622f487722d9d400075f74dd" start="20261217191855 +0000" stop="20261217210000 +0000">
+        <title>Ein Engel auf Erden</title>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/622f487722d9d400075f74dd/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
     <programme channel="6305ca798bd95300072d2f93" start="20261217163100 +0000" stop="20261217170100 +0000">
         <title>Fußballtrainer Wulff</title>
@@ -19839,15 +19809,10 @@ Wohnen, Reisen, Mode und Gesundheit.</desc>
         <desc>Der Gastwirt Franz Gmeiner möchte in dem kleinen Tiroler Skiort Reith eine Seilbahn errichten lassen, um mehr Touristen in die Gegend zu locken. Dazu benötigt er aber die finanzielle Unterstützung der Hotelbesitzerin Moser.</desc>
         <icon src="https://images.pluto.tv/series/65cfcd465c25f60013a8d6e7/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="6305ca798bd95300072d2f93" start="20261217191600 +0000" stop="20261217205800 +0000">
-        <title>Liebesgrüße aus Tirol</title>
-        <desc>Eine wohlhabende Witwe beschließt, in Kitzbühel ein Institut für Kinderpsychologie zu stiften. Eine Bedingung stellt sie jedoch: Die hoch dotierte Stelle des Forschungsleiters darf nur an einen Professor vergeben werden, der auch eigene Kinder hat.</desc>
-        <icon src="https://images.pluto.tv/series/65cf32724927ad001456c4c1/tile_1787738863227.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="6305ca798bd95300072d2f93" start="20261217205800 +0000" stop="20261217224300 +0000">
-        <title>Der Pfundskerl</title>
-        <desc>Die Tänzerin Jessi wird bei einer Musicalaufführung im Hamburger Operettenhaus durch eine herabfallende Kulisse schwer verletzt. Der Anschlag galt offenbar der Erstbesetzung Vanessa, die sich kurz vor dem Auftritt den Knöchel verknackst hatte.</desc>
-        <icon src="https://images.pluto.tv/series/65cf326b4927ad001456b939/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    <programme channel="6305ca798bd95300072d2f93" start="20261217191600 +0000" stop="20261217210000 +0000">
+        <title>Filmgold</title>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/6305ca798bd95300072d2f93/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
     <programme channel="642ad2127ef83900085f8910" start="20261217165802 +0000" stop="20261217172602 +0000">
         <title>Mork vom Ork: Mork rollt ins Ziel</title>
@@ -19874,25 +19839,10 @@ Wohnen, Reisen, Mode und Gesundheit.</desc>
         <desc>Der kosmische Schabernack von Raumfahrer Mork geht so weit, dass er Mindy überrascht, indem er ihren Jeep in ihrem Wohnzimmer direkt über Mr. Bickleys Wohnung zusammenbaut – mit katastrophalen Folgen.</desc>
         <icon src="https://images.pluto.tv/series/645ce838274ca8001ad79d32/tile_1785879721632.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="642ad2127ef83900085f8910" start="20261217191902 +0000" stop="20261217194702 +0000">
-        <title>Mork vom Ork: Schönes Wetter heute</title>
-        <desc>Mindy bekommt einen Job bei einem kleinen Fernsehsender und liefert ein desaströses Debüt vor der Kamera ab, doch dann eilt Mork mit seiner abgefahrenen, Ork-mäßigen Darbietung der Abendnachrichten zur tumultartigen Rettung.</desc>
-        <icon src="https://images.pluto.tv/series/645ce838274ca8001ad79d32/tile_1785879721632.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="642ad2127ef83900085f8910" start="20261217194702 +0000" stop="20261217201632 +0000">
-        <title>Mork vom Ork: Unter Brüdern</title>
-        <desc>Als Mindy eine von Morks Gourmet-Köstlichkeiten isst, verwandelt sie sich in eine schrullige Orkanerin, die bei ihrem Familientreffen Aufregung verbreitet und ihrem aufgeblasenen Onkel Dave einen bizarren Abend bereitet, den er nicht vergessen wird.</desc>
-        <icon src="https://images.pluto.tv/series/645ce838274ca8001ad79d32/tile_1785879721632.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="642ad2127ef83900085f8910" start="20261217201632 +0000" stop="20261217204432 +0000">
-        <title>Mork vom Ork: Mork und der Pennerblues</title>
-        <desc>Mork veranstaltet seinen eigenen TV-Spendenmarathon, um Mindy beim Sammeln von Spendengeldern für wohltätige Zwecke zu helfen, ist dabei aber so tollpatschig und erfolglos, dass er betteln gehen muss, um das benötigte Geld aufzutreiben.</desc>
-        <icon src="https://images.pluto.tv/series/645ce838274ca8001ad79d32/tile_1785879721632.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="642ad2127ef83900085f8910" start="20261217204432 +0000" stop="20261217211132 +0000">
-        <title>Mork vom Ork: Mork trifft Robin Williams</title>
-        <desc>Mork, der noch nie von Robin Williams gehört hat und den Gedanken belächelt, ihm ähnlich zu sehen, wird von einem Haufen Fans erdrückt, die ihn für den beliebten Komiker halten, und hat dann eine direkte, urkomische Begegnung mit dem berühmten Star.</desc>
-        <icon src="https://images.pluto.tv/series/645ce838274ca8001ad79d32/tile_1785879721632.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    <programme channel="642ad2127ef83900085f8910" start="20261217191902 +0000" stop="20261217210000 +0000">
+        <title>Mork vom Ork</title>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/642ad2127ef83900085f8910/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
     <programme channel="64be7398e4391c0008cdedfe" start="20261217152022 +0000" stop="20261217171719 +0000">
         <title>Zwei Asse trumpfen auf</title>
@@ -19904,15 +19854,10 @@ Wohnen, Reisen, Mode und Gesundheit.</desc>
         <desc>Zwei Polizisten, die gute Freunde sind, fahren nach Miami. Sie sind einem Sträfling auf der Spur, der nach seiner Entlassung aus dem Gefängnis die riesige Beute eines Raubüberfalls von vor zehn Jahren wiederbeschaffen will.</desc>
         <icon src="https://images.pluto.tv/series/6a0aff4fffc66442897f870e/tile_1779105616382.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="64be7398e4391c0008cdedfe" start="20261217190819 +0000" stop="20261217205837 +0000">
-        <title>Banana Joe</title>
-        <desc>Bud Spencer spielt Banana Joe, einen Bananenhändler, der ein Dorf und seine Bewohner vor den Machenschaften eines zwielichtigen Typen verteidigt.</desc>
-        <icon src="https://images.pluto.tv/series/6a0aff4dffc66442897f147c/tile_1779105613781.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="64be7398e4391c0008cdedfe" start="20261217205837 +0000" stop="20261217225833 +0000">
-        <title>Der Supercop</title>
-        <desc>Terence Hill spielt den Polizisten Dave Speed, einen Beamten aus Miami, der nach einem Unfall über Superkräfte verfügt und es mit einer Bande von Geldfälschern zu tun hat.</desc>
-        <icon src="https://images.pluto.tv/series/6a0aff54ffc6644289805b9d/tile_1779105621866.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    <programme channel="64be7398e4391c0008cdedfe" start="20261217190819 +0000" stop="20261217210000 +0000">
+        <title>Pluto TV Bud &amp; Terence</title>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/64be7398e4391c0008cdedfe/featuredImage_1776936976930.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
     <programme channel="65004605110545000842035d" start="20261217151302 +0000" stop="20261217171534 +0000">
         <title>Zwei bärenstarke Typen</title>
@@ -19924,15 +19869,10 @@ Wohnen, Reisen, Mode und Gesundheit.</desc>
         <desc>Der Duke, Lee Marvin und Jack Warden spielen Marine-Kumpels, die sich nach dem Krieg in Französisch-Polynesien niedergelassen haben. Das Hauptquartier ist Donovans Riff, Waynes Stammkneipe.</desc>
         <icon src="https://images.pluto.tv/series/62fb9d9a85bbed001af85c55/tile_1783593362523.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="65004605110545000842035d" start="20261217191334 +0000" stop="20261217211946 +0000">
-        <title>Congo</title>
-        <desc>Als die Suche eines Forschers nach einer Diamantenmine im Congo tragisch endet, schickt sein Vater, der Leiter der Operation, Dr. Karen Ross (Laura Linney) in den Dschungel, um vielleicht seinen Sohn, unbedingt aber die Diamanten zu finden.</desc>
-        <icon src="https://images.pluto.tv/series/6890985799a2f3e74a342d35/tile_1782995401840.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="65004605110545000842035d" start="20261217211946 +0000" stop="20261217231519 +0000">
-        <title>Die Verwegenen Sieben</title>
-        <desc>Gene Hackman spielt in diesem eindrucksvollen und actiongeladenen Abenteuer Colonel Jason Rhodes, einen besessenen Mann.</desc>
-        <icon src="https://images.pluto.tv/series/6a0343444a77e2cd1526831b/tile_1781714161348.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    <programme channel="65004605110545000842035d" start="20261217191334 +0000" stop="20261217210000 +0000">
+        <title>Pluto TV Action</title>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/65004605110545000842035d/featuredImage_1779087603285.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
     <programme channel="652e7582cc7abc0008439bfe" start="20261217163703 +0000" stop="20261217170103 +0000">
         <title>Takeshi's Castle Indonesia</title>
@@ -19964,15 +19904,10 @@ Wohnen, Reisen, Mode und Gesundheit.</desc>
         <desc>Roman Kemp moderiert, während sich neue Kandidaten ihren Weg zur Burg von Takeshi erkämpfen. Doch wird es ihnen gelingen, trotz Rutschwand, Strandgammler und Fliegenpilz den Sieg für sich zu beanspruchen?</desc>
         <icon src="https://images.pluto.tv/series/5d80c3e0665a00cccece6e40/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="652e7582cc7abc0008439bfe" start="20261217190503 +0000" stop="20261217193003 +0000">
-        <title>Takeshi's Castle Indonesia</title>
-        <desc>Roman Kemp moderiert, während 100 Kandidaten Herausforderungen wie die lustige Rutschwand bezwingen, um die Burg von Takeshi zu stürmen. Haben sie das Zeug, die Wachen zu besiegen und den Sieg für sich zu beanspruchen?</desc>
-        <icon src="https://images.pluto.tv/series/5d80c3e0665a00cccece6e40/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="652e7582cc7abc0008439bfe" start="20261217193003 +0000" stop="20261217214203 +0000">
-        <title>Mulan - Legende einer Kriegerin</title>
-        <desc>Episch, beeindruckend und actiongeladen kommt die Realverfilmung der chinesischen Legende von der Kriegerin "Mulan" daher. Vom Action Director von "Hero", mit Vicky Zhao Wei.</desc>
-        <icon src="https://images.pluto.tv/series/63f8cb56c33aa40013c54437/tile_1767859183606.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    <programme channel="652e7582cc7abc0008439bfe" start="20261217190503 +0000" stop="20261217210000 +0000">
+        <title>Pluto TV Kumite</title>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/652e7582cc7abc0008439bfe/featuredImage_1792572109572.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
     <programme channel="65a67d200c7ff50008cb131a" start="20261217165711 +0000" stop="20261217175340 +0000">
         <title>Star Trek: Deep Space Nine: Tosk, der Gejagte</title>
@@ -19989,15 +19924,10 @@ Wohnen, Reisen, Mode und Gesundheit.</desc>
         <desc>Jadzia Dax soll vor drei Jahrzehnten in der Gestalt von Curzon Dax den Vater von Eilon Tandro ermordet haben. Nun soll ihr deshalb der Prozess gemacht werden.</desc>
         <icon src="https://images.pluto.tv/series/65cf176892556900136d78ac/tile_1793034361518.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="65a67d200c7ff50008cb131a" start="20261217194630 +0000" stop="20261217204251 +0000">
-        <title>Star Trek: Deep Space Nine: Der Parasit</title>
-        <desc>Auf einem schwer beschädigten Schiff findet die Besatzung der DS9 als einzige Überlebende die Polizistin Ty Kajada. Sie sollte den Schwerverbrecher Rao Vantika bewachen.</desc>
-        <icon src="https://images.pluto.tv/series/65cf176892556900136d78ac/tile_1793034361518.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="65a67d200c7ff50008cb131a" start="20261217204251 +0000" stop="20261217213912 +0000">
-        <title>Star Trek: Deep Space Nine: Chula – Das Spiel</title>
-        <desc>Zum ersten Mal soll eine Delegation von Wadi aus dem Gamma-Quadranten auf Deep Space Nine empfangen werden. Doch die Fremden wollen sofort zum Spielen in Quarks Casino.</desc>
-        <icon src="https://images.pluto.tv/series/65cf176892556900136d78ac/tile_1793034361518.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    <programme channel="65a67d200c7ff50008cb131a" start="20261217194630 +0000" stop="20261217210000 +0000">
+        <title>Star Trek: Deep Space Nine</title>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/65a67d200c7ff50008cb131a/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
     <programme channel="66337de656fc840008ff7a65" start="20261217155229 +0000" stop="20261217173211 +0000">
         <title>Airplane II: The Sequel</title>
@@ -20009,10 +19939,10 @@ Wohnen, Reisen, Mode und Gesundheit.</desc>
         <desc>Ein Blick und man weiß, dass sie von weit weg kommen. Jetzt wohnen sie in New Jersey, aber davor lebten sie in "Frankreich", beziehungsweise auf dem weit, weit entfernten Planeten Remulak. Sie sind die Coneheads.</desc>
         <icon src="https://images.pluto.tv/series/64c27f680a21a3001334e710/tile_1782982802494.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="66337de656fc840008ff7a65" start="20261217190911 +0000" stop="20261217210633 +0000">
-        <title>Die Teufelin</title>
-        <desc>Mary Fisher (Meryl Streep) hat alles: eine Villa mit Meerblick, eine Karriere als Liebesromanautorin... und Ruth Patchetts Ehemann! Doch Ruth will ihn nicht nur zurückgewinnen... sie beweist das alte Sprichwort von der verschmähten Frau!</desc>
-        <icon src="https://images.pluto.tv/series/6abf88a078e140e3e48c0296/tile_1790937259900.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    <programme channel="66337de656fc840008ff7a65" start="20261217190911 +0000" stop="20261217210000 +0000">
+        <title>Pluto TV Kult Comedies</title>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/66337de656fc840008ff7a65/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
     <programme channel="663a163f8ea5560008a3f234" start="20261217162600 +0000" stop="20261217171400 +0000">
         <title>Andromeda</title>
@@ -20034,15 +19964,10 @@ Wohnen, Reisen, Mode und Gesundheit.</desc>
         <desc>Beka und Tyr sind nicht aus dem Dimensionsportal zurückgekehrt. Dylan und die Crew suchen nach ihnen.</desc>
         <icon src="https://images.pluto.tv/series/6b19a9f55c74a125badf31d3/tile_1796844022225.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="663a163f8ea5560008a3f234" start="20261217193700 +0000" stop="20261217202500 +0000">
+    <programme channel="663a163f8ea5560008a3f234" start="20261217193700 +0000" stop="20261217210000 +0000">
         <title>Andromeda</title>
-        <desc>Ein Päckchen mit einer geheimnisvollen Scherbe bringt Dylan in Mordverdacht.</desc>
-        <icon src="https://images.pluto.tv/series/6b19a9f55c74a125badf31d3/tile_1796844022225.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="663a163f8ea5560008a3f234" start="20261217202500 +0000" stop="20261217211300 +0000">
-        <title>Andromeda</title>
-        <desc>Dylan rettet die Besatzung eines havarierten Raumschiffes. Nach einer Weile entpuppen sich die Geretteten als Piraten.</desc>
-        <icon src="https://images.pluto.tv/series/6b19a9f55c74a125badf31d3/tile_1796844022225.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/663a163f8ea5560008a3f234/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
     <programme channel="677fafd91da79bfe4fb0b4ec" start="20261217161800 +0000" stop="20261217171100 +0000">
         <title>Zurück in die Vergangenheit</title>
@@ -20064,15 +19989,10 @@ Wohnen, Reisen, Mode und Gesundheit.</desc>
         <desc>Sam macht einen Zeitsprung zurück ins Jahr 1963, wo er in den Körper der Sängerin Cheree schlüpft. Er muss seine Bandkollegin Lynell davor bewahren, dass sie einen Vertrag mit dem Clubbesitzer und Zuhälter Bobby Lee unterschreibt.</desc>
         <icon src="https://images.pluto.tv/series/6a446e62925ff998a6736c01/tile_1782869603838.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="677fafd91da79bfe4fb0b4ec" start="20261217194800 +0000" stop="20261217204100 +0000">
-        <title>Zurück in die Vergangenheit</title>
-        <desc>Sam muss als Co-Pilot eines Privatflugzeugs versuchen, das Leben eines der Passagiere zu retten. Grant und Michelle Cutter befinden sich an Bord der Maschine, als über dem Bermuda-Dreieck plötzlich der Kompass des Flugzeugs ausfällt.</desc>
-        <icon src="https://images.pluto.tv/series/6a446e62925ff998a6736c01/tile_1782869603838.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="677fafd91da79bfe4fb0b4ec" start="20261217204100 +0000" stop="20261217213300 +0000">
-        <title>Zurück in die Vergangenheit</title>
-        <desc>Sam muss ins Jahr 1982 reisen und den Tod von Jani Eisenberg verhindern. Dazu schlüpft er in den Körper von Eisenbergs Kollegen Roberto Gutierrez. Die beiden Journalisten sollen einen Mann interviewen, der angeblich Außerirdische gesehen haben will.</desc>
-        <icon src="https://images.pluto.tv/series/6a446e62925ff998a6736c01/tile_1782869603838.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    <programme channel="677fafd91da79bfe4fb0b4ec" start="20261217194800 +0000" stop="20261217210000 +0000">
+        <title>Quantum Leap</title>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/677fafd91da79bfe4fb0b4ec/featuredImage_1770397003859.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
     <programme channel="677fb078a4af36ad50111032" start="20261217165300 +0000" stop="20261217174600 +0000">
         <title>The Bionic Woman</title>
@@ -20089,15 +20009,10 @@ Wohnen, Reisen, Mode und Gesundheit.</desc>
         <desc>Der Sohn eines verrückten Wissenschaftlers reaktiviert dessen Armee der Roboter-Girls.</desc>
         <icon src="https://images.pluto.tv/series/69a19d3f390140d1aa5fa342/tile_1772199232666.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="677fb078a4af36ad50111032" start="20261217193600 +0000" stop="20261217203100 +0000">
-        <title>Bionic Woman</title>
-        <desc>Der Sohn eines verrückten Wissenschaftlers verhandelt mit Jaime, Oscar und Dr. Wells über das Lösegeld für eine gefährliche Energiewaffe im Erdorbit. Die Bedrohung aus dem Weltraum zwingt die Gruppe zu schwierigen Verhandlungen mit ihm.</desc>
-        <icon src="https://images.pluto.tv/series/69a19d3f390140d1aa5fa342/tile_1772199232666.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="677fb078a4af36ad50111032" start="20261217203100 +0000" stop="20261217212500 +0000">
-        <title>Bionic Woman</title>
-        <desc>Jaime versucht, das Leben eines OSI-Wissenschaftlers zu retten, der Rodeo-Meister werden möchte.</desc>
-        <icon src="https://images.pluto.tv/series/69a19d3f390140d1aa5fa342/tile_1772199232666.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    <programme channel="677fb078a4af36ad50111032" start="20261217193600 +0000" stop="20261217210000 +0000">
+        <title>Die Sieben-Millionen-Dollar-Frau</title>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/677fb078a4af36ad50111032/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
     <programme channel="67ebc04855de98dc71428538" start="20261217163009 +0000" stop="20261217170009 +0000">
         <title>Pluto TV Emmanuelle Filme  - Daytime Card</title>
@@ -20124,25 +20039,10 @@ Wohnen, Reisen, Mode und Gesundheit.</desc>
         <desc>Self-determined and sensual, the young Emmanuelle experiences exciting adventures in all corners of the world, reflects on love, and gives free rein to her lust and passion.</desc>
         <icon src="https://images.pluto.tv/series/697375fca060d9fa6c60c7fd/tile_1769174550668.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="67ebc04855de98dc71428538" start="20261217190009 +0000" stop="20261217193009 +0000">
-        <title>Pluto TV Emmanuelle Filme  - Daytime Card</title>
-        <desc>Self-determined and sensual, the young Emmanuelle experiences exciting adventures in all corners of the world, reflects on love, and gives free rein to her lust and passion.</desc>
-        <icon src="https://images.pluto.tv/series/697375fca060d9fa6c60c7fd/tile_1769174550668.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="67ebc04855de98dc71428538" start="20261217193009 +0000" stop="20261217200009 +0000">
-        <title>Pluto TV Emmanuelle Filme  - Daytime Card</title>
-        <desc>Self-determined and sensual, the young Emmanuelle experiences exciting adventures in all corners of the world, reflects on love, and gives free rein to her lust and passion.</desc>
-        <icon src="https://images.pluto.tv/series/697375fca060d9fa6c60c7fd/tile_1769174550668.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="67ebc04855de98dc71428538" start="20261217200009 +0000" stop="20261217203009 +0000">
-        <title>Pluto TV Emmanuelle Filme  - Daytime Card</title>
-        <desc>Self-determined and sensual, the young Emmanuelle experiences exciting adventures in all corners of the world, reflects on love, and gives free rein to her lust and passion.</desc>
-        <icon src="https://images.pluto.tv/series/697375fca060d9fa6c60c7fd/tile_1769174550668.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="67ebc04855de98dc71428538" start="20261217203009 +0000" stop="20261217210009 +0000">
-        <title>Pluto TV Emmanuelle Filme  - Daytime Card</title>
-        <desc>Self-determined and sensual, the young Emmanuelle experiences exciting adventures in all corners of the world, reflects on love, and gives free rein to her lust and passion.</desc>
-        <icon src="https://images.pluto.tv/series/697375fca060d9fa6c60c7fd/tile_1769174550668.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    <programme channel="67ebc04855de98dc71428538" start="20261217190009 +0000" stop="20261217210000 +0000">
+        <title>Pluto TV Emmanuelle Filme</title>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/67ebc04855de98dc71428538/featuredImage_1768808619480.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
     <programme channel="6824539e1295f98347e95242" start="20261217165117 +0000" stop="20261217171623 +0000">
         <title>Missions</title>
@@ -20174,25 +20074,10 @@ Wohnen, Reisen, Mode und Gesundheit.</desc>
         <desc>Komarov offenbart gegenüber Jeanne, dass Goldstein sie nicht belogen hat. Derweil reist die Besatzung durch ein mysteriöses Portal inmitten der marsianischen Kraterlandschaft. Auf der anderen Seite angekommen, wartet eine Entscheidung auf sie...</desc>
         <icon src="https://images.pluto.tv/series/68b5868affda357d9d845f62/tile_1768238281860.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="6824539e1295f98347e95242" start="20261217192325 +0000" stop="20261217195056 +0000">
+    <programme channel="6824539e1295f98347e95242" start="20261217192325 +0000" stop="20261217210000 +0000">
         <title>Missions</title>
-        <desc>Die abenteuerliche Reise auf dem Mars geht weiter: In einem seltsamen Wald entdecken die Besatzungsmitglieder der Nausicäa Spuren von Leben. William Meyer entscheidet, Sam zurück zum Raumschiff zu schicken.</desc>
-        <icon src="https://images.pluto.tv/series/68b5868affda357d9d845f62/tile_1768238281860.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="6824539e1295f98347e95242" start="20261217195056 +0000" stop="20261217201748 +0000">
-        <title>Missions</title>
-        <desc>William Meyer, ein Schweizer Milliardär, stellt eine Crew zusammen, die mit einer von ihm finanzierten, europäischen Marsmission als erste Menschen den Mars betreten sollen...</desc>
-        <icon src="https://images.pluto.tv/series/68b5868affda357d9d845f62/tile_1768238281860.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="6824539e1295f98347e95242" start="20261217201748 +0000" stop="20261217204435 +0000">
-        <title>Missions</title>
-        <desc>Sam und Alan beschäftigen sich mit der Frage nach dem Ursprung des Portals, durch das sie gereist sind. Jeanne ist derweil festentschlossen, auf die Erde zurückzukehren. Doch bevor sie ihre Reise antreten kann, muss sie sich noch auf eine Suche begeben...</desc>
-        <icon src="https://images.pluto.tv/series/68b5868affda357d9d845f62/tile_1768238281860.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="6824539e1295f98347e95242" start="20261217204435 +0000" stop="20261217211043 +0000">
-        <title>Missions</title>
-        <desc>Es kommt zum ultimativen Showdown als die Besatzung in eine böse Falle tappt. Auch, wenn schon alles verloren scheint, muss sie sich dieser Herausforderung stellen. Doch gelingt es der Crew am Ende, den Feind zu besiegen und zurück zu Erde zu kehren?</desc>
-        <icon src="https://images.pluto.tv/series/68b5868affda357d9d845f62/tile_1768238281860.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/6824539e1295f98347e95242/featuredImage_1756201078594.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
     <programme channel="688734b9035d6ef9c34aac16" start="20261217164558 +0000" stop="20261217174133 +0000">
         <title>Die fliegenden Ärzte</title>
@@ -20209,15 +20094,10 @@ Wohnen, Reisen, Mode und Gesundheit.</desc>
         <desc>Der asthmakranke kleine Jason erscheint nicht zur Sprechstunde, so macht Tom sich auf den Weg zu ihm, und findet seine Mutter krank vor. Als Tom Jason daraufhin mitnimmt, verirrt er sich und die beiden müssen eine Nacht im Busch verbringen.</desc>
         <icon src="https://images.pluto.tv/series/68ca934883275eb994e179d5/tile_1775116081181.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="688734b9035d6ef9c34aac16" start="20261217193226 +0000" stop="20261217202847 +0000">
+    <programme channel="688734b9035d6ef9c34aac16" start="20261217193226 +0000" stop="20261217210000 +0000">
         <title>Die fliegenden Ärzte</title>
-        <desc>D. J. bekommt Besuch von seinem Vater, der inn mit nach Griechenland  nehmen will, wo er ein Hotel führt. Doch D. J. ist die Arbeit im Outback sehr wichtig. Um seinen Vater zu überzeugen, nimmt D. J. ihn mit zu dem Einsiedler Russ...</desc>
-        <icon src="https://images.pluto.tv/series/68ca934883275eb994e179d5/tile_1775116081181.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="688734b9035d6ef9c34aac16" start="20261217202847 +0000" stop="20261217212507 +0000">
-        <title>Die fliegenden Ärzte</title>
-        <desc>Davids Besuch aus Studienzeiten reisst alte Wunden auf: Peter ist mit Kate zusammen, in die David immer noch verliebt ist. Nachden D. J. ausgewandert ist, bekommen die "Flying Doctors" mit der neuen Funkerin Clare interessanten Zuwachs.</desc>
-        <icon src="https://images.pluto.tv/series/68ca934883275eb994e179d5/tile_1775116081181.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/688734b9035d6ef9c34aac16/featuredImage_1758284322985.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
     <programme channel="68ad90673efb41cd97c95825" start="20261217163825 +0000" stop="20261217173047 +0000">
         <title>Outer Limits – Die unbekannte Dimension</title>
@@ -20234,15 +20114,10 @@ Wohnen, Reisen, Mode und Gesundheit.</desc>
         <desc>Zwei Brüder wollen die Kontrolle über ein millionenschweres Pharmaunternehmen und einen Impfstoff, der das Geheimnis des ewigen Lebens bergen könnte.</desc>
         <icon src="https://images.pluto.tv/series/69a54a884b1996b7d1c8f00a/tile_1781506801669.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="68ad90673efb41cd97c95825" start="20261217191546 +0000" stop="20261217200809 +0000">
-        <title>Outer Limits – Die unbekannte Dimension</title>
-        <desc>In einer von Aliens kontrollierten Gesellschaft rebellieren eine Mutter und ihr Mann, als sie ihr Kind an eine „weise Mutter“ abgeben sollen.</desc>
-        <icon src="https://images.pluto.tv/series/69a54a884b1996b7d1c8f00a/tile_1781506801669.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="68ad90673efb41cd97c95825" start="20261217200809 +0000" stop="20261217210032 +0000">
-        <title>Outer Limits – Die unbekannte Dimension</title>
-        <desc>Einen Mann (Arye Gross) lähmen Bilder aus der Vergangenheit. Eine Behandlung hilft, aber um geheilt zu werden, muss er die Wahrheit herausfinden.</desc>
-        <icon src="https://images.pluto.tv/series/69a54a884b1996b7d1c8f00a/tile_1781506801669.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    <programme channel="68ad90673efb41cd97c95825" start="20261217191546 +0000" stop="20261217210000 +0000">
+        <title>The Outer Limits</title>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/68ad90673efb41cd97c95825/featuredImage_1768464264146.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
     <programme channel="68d27437e6767bdeb23f0336" start="20261217163012 +0000" stop="20261217170012 +0000">
         <title>Gigolos</title>
@@ -20269,25 +20144,10 @@ Wohnen, Reisen, Mode und Gesundheit.</desc>
         <desc>Lust auf ein Date mit Nick? Oder doch lieber Jimmy? Was ist mit Brace, Steven oder Vin? Du kannst dich nicht entscheiden? Musst du auch nicht – hier kannst du sie alle haben. Begleite die fünf Gigolos durch ihren prickelnden Alltag.</desc>
         <icon src="https://images.pluto.tv/series/69787dc2644861a57cf77b14/tile_1769504195258.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="68d27437e6767bdeb23f0336" start="20261217190012 +0000" stop="20261217193012 +0000">
+    <programme channel="68d27437e6767bdeb23f0336" start="20261217190012 +0000" stop="20261217210000 +0000">
         <title>Gigolos</title>
-        <desc>Lust auf ein Date mit Nick? Oder doch lieber Jimmy? Was ist mit Brace, Steven oder Vin? Du kannst dich nicht entscheiden? Musst du auch nicht – hier kannst du sie alle haben. Begleite die fünf Gigolos durch ihren prickelnden Alltag.</desc>
-        <icon src="https://images.pluto.tv/series/69787dc2644861a57cf77b14/tile_1769504195258.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="68d27437e6767bdeb23f0336" start="20261217193012 +0000" stop="20261217200012 +0000">
-        <title>Gigolos</title>
-        <desc>Lust auf ein Date mit Nick? Oder doch lieber Jimmy? Was ist mit Brace, Steven oder Vin? Du kannst dich nicht entscheiden? Musst du auch nicht – hier kannst du sie alle haben. Begleite die fünf Gigolos durch ihren prickelnden Alltag.</desc>
-        <icon src="https://images.pluto.tv/series/69787dc2644861a57cf77b14/tile_1769504195258.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="68d27437e6767bdeb23f0336" start="20261217200012 +0000" stop="20261217203012 +0000">
-        <title>Gigolos</title>
-        <desc>Lust auf ein Date mit Nick? Oder doch lieber Jimmy? Was ist mit Brace, Steven oder Vin? Du kannst dich nicht entscheiden? Musst du auch nicht – hier kannst du sie alle haben. Begleite die fünf Gigolos durch ihren prickelnden Alltag.</desc>
-        <icon src="https://images.pluto.tv/series/69787dc2644861a57cf77b14/tile_1769504195258.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="68d27437e6767bdeb23f0336" start="20261217203012 +0000" stop="20261217210012 +0000">
-        <title>Gigolos</title>
-        <desc>Lust auf ein Date mit Nick? Oder doch lieber Jimmy? Was ist mit Brace, Steven oder Vin? Du kannst dich nicht entscheiden? Musst du auch nicht – hier kannst du sie alle haben. Begleite die fünf Gigolos durch ihren prickelnden Alltag.</desc>
-        <icon src="https://images.pluto.tv/series/69787dc2644861a57cf77b14/tile_1769504195258.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/68d27437e6767bdeb23f0336/featuredImage_1758705599585.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
     <programme channel="69492467ae33e24d916e56cf" start="20261217164425 +0000" stop="20261217171125 +0000">
         <title>Die Enterprise: Die Rettungsmission</title>
@@ -20319,25 +20179,10 @@ Wohnen, Reisen, Mode und Gesundheit.</desc>
         <desc>Kirk und die Crew begegnen einer Rasse intelligenter Pflanzen und einem verrückten Wissenschaftler, der der Galaxis Frieden bringen will.</desc>
         <icon src="https://images.pluto.tv/series/63ecbc9b2fc234001307df89/tile_1787004734025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="69492467ae33e24d916e56cf" start="20261217192625 +0000" stop="20261217195640 +0000">
-        <title>Star Trek: Lower Decks</title>
-        <desc>Mariner nutzt Boimlers Holodeck-Programm, um sich selbst als Bösewichtin in einem Film im Stil von Lower Decks darzustellen.</desc>
-        <icon src="https://images.pluto.tv/series/6970e22351ef20e55565c17b/tile_1773855765118.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="69492467ae33e24d916e56cf" start="20261217195640 +0000" stop="20261217202821 +0000">
-        <title>Star Trek: Lower Decks</title>
-        <desc>Staffelfinale. Die USS Cerritos trifft auf einen bekannten Gegner. Tendi hilft einer strauchelnden Rekrutin, sich zurechtzufinden.</desc>
-        <icon src="https://images.pluto.tv/series/6970e22351ef20e55565c17b/tile_1773855765118.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="69492467ae33e24d916e56cf" start="20261217202821 +0000" stop="20261217205653 +0000">
-        <title>Star Trek: Lower Decks</title>
-        <desc>Staffel-Premiere. Ungefähr drei Monate nach den Ereignissen von Staffel Eins wird die USS Cerritos auf eine Mission entsandt, die zu einer Begegnung mit "seltsamen Energien" führt.</desc>
-        <icon src="https://images.pluto.tv/series/6970e22351ef20e55565c17b/tile_1773855765118.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="69492467ae33e24d916e56cf" start="20261217205653 +0000" stop="20261217212513 +0000">
-        <title>Star Trek: Lower Decks</title>
-        <desc>Unsere Unterdeckler werden nicht warm mit Ensign Jet Manhaver, der Boimlers Kojen- und Schichtnachfolger wird. Währenddessen erhaschen wir einen Einblick in Boimlers Leben auf der USS Titan, das aufregender ausfällt als erwartet.</desc>
-        <icon src="https://images.pluto.tv/series/6970e22351ef20e55565c17b/tile_1773855765118.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    <programme channel="69492467ae33e24d916e56cf" start="20261217192625 +0000" stop="20261217210000 +0000">
+        <title>Pluto TV Star Trek: Animation</title>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/69492467ae33e24d916e56cf/featuredImage_1770896970638.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
     <programme channel="69b01641a9b840a456a11c18" start="20261217165433 +0000" stop="20261217175059 +0000">
         <title>Schlosshotel Orth</title>
@@ -20354,15 +20199,10 @@ Wohnen, Reisen, Mode und Gesundheit.</desc>
         <desc>Geldsorgen in Gmunden. Jacobs Villa braucht ein neues Dach und auch ein Graf ist bankrott. Ob einen Tod vortäuschen da die richtige Lösung ist?</desc>
         <icon src="https://images.pluto.tv/series/6985fc50794825e3ae2b5936/tile_1770388560970.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="69b01641a9b840a456a11c18" start="20261217194415 +0000" stop="20261217204032 +0000">
+    <programme channel="69b01641a9b840a456a11c18" start="20261217194415 +0000" stop="20261217210000 +0000">
         <title>Schlosshotel Orth</title>
-        <desc>Playboy Hardy zieht ins Schlosshotel. Nun wimmelt es vor Reportern. Die Schlosshotelküche und auch Jacob stecken in monetären Schwierigkeiten.</desc>
-        <icon src="https://images.pluto.tv/series/6985fc50794825e3ae2b5936/tile_1770388560970.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="69b01641a9b840a456a11c18" start="20261217204032 +0000" stop="20261217213704 +0000">
-        <title>Schlosshotel Orth</title>
-        <desc>Bei einem Werbedreh kommt es zu einem tödlichen Unfall. Anna bangt um ihren Job, doch dann hat sie eine Idee.</desc>
-        <icon src="https://images.pluto.tv/series/6985fc50794825e3ae2b5936/tile_1770388560970.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/69b01641a9b840a456a11c18/featuredImage_1775134475322.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
     <programme channel="69b0167477cdde1f05c8a625" start="20261217165221 +0000" stop="20261217175247 +0000">
         <title>Der Bergdoktor</title>
@@ -20379,15 +20219,10 @@ Wohnen, Reisen, Mode und Gesundheit.</desc>
         <desc>Alexandra ist überglücklich, als Thomas ihr mitteilt, dass sie schwanger ist. Doch bei ihrer Rückkehr ins Schloss erfährt sie von Eva, dass sie die Geliebte ihres Mannes sei. Verzweifelt flüchtet sich die Gräfin in ihre Berghütte.</desc>
         <icon src="https://images.pluto.tv/series/69fc69a84c1064447f1270e2/tile_1778149802059.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="69b0167477cdde1f05c8a625" start="20261217194711 +0000" stop="20261217204545 +0000">
+    <programme channel="69b0167477cdde1f05c8a625" start="20261217194711 +0000" stop="20261217210000 +0000">
         <title>Der Bergdoktor</title>
-        <desc>Der Bergdoktor und Maxl finden im Wald eine verletzte junge Frau, die sich an nichts erinnern kann, und nehmen sie mit ins Doktorhaus. Bei der Untersuchung entdeckt Thomas eine alte Gehirnverletzung, die epileptische Anfälle verursacht.</desc>
-        <icon src="https://images.pluto.tv/series/69fc69a84c1064447f1270e2/tile_1778149802059.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="69b0167477cdde1f05c8a625" start="20261217204545 +0000" stop="20261217214159 +0000">
-        <title>Der Bergdoktor</title>
-        <desc>In Sonnenstein wird die Post überfallen. Franzi passiert nichts, doch Pankraz ist entschlossen, den Räuber zu finden. Er verfolgt die Spur und landet bei Ludwig Breinfalk. Doch wie kann der fromme Bauer für so eine Tat in Frage kommen?</desc>
-        <icon src="https://images.pluto.tv/series/69fc69a84c1064447f1270e2/tile_1778149802059.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/69b0167477cdde1f05c8a625/featuredImage_1777303231853.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
     <programme channel="69b14863dd687227e1e4b6b2" start="20261217164700 +0000" stop="20261217173900 +0000">
         <title>seaQuest DSV: Landurlaub</title>
@@ -20404,15 +20239,10 @@ Wohnen, Reisen, Mode und Gesundheit.</desc>
         <desc>Ein mit Atomraketen bestücktes U-Boot verschwindet während eines Manövers. Wenige Zeit später taucht das Schiff während eines Angriffs auf einen Hafen wieder auf.</desc>
         <icon src="https://images.pluto.tv/series/69cf7b115791ba8c1351a8aa/tile_1775205138425.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="69b14863dd687227e1e4b6b2" start="20261217192300 +0000" stop="20261217202600 +0000">
-        <title>seaQuest DSV</title>
-        <desc>Die SeaQuest eilt zu der Pflanzenforschungsstation Calimar, doch vor Ort finden sie keinen der über 200 Bewohner der Station. Die meisten Pflanzen des ehemaligen Gartens sind zu Staub zerfallen.</desc>
-        <icon src="https://images.pluto.tv/series/69cf7b115791ba8c1351a8aa/tile_1775205138425.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="69b14863dd687227e1e4b6b2" start="20261217202600 +0000" stop="20261217213000 +0000">
-        <title>seaQuest DSV</title>
-        <desc>Lieutenant Brody trifft unerwartet seine Mutter Allison, die er für tot hielt. Sie hatte sich in den Kälteschlaf versetzen lassen, da sie an einem tödlichen Virus litt.</desc>
-        <icon src="https://images.pluto.tv/series/69cf7b115791ba8c1351a8aa/tile_1775205138425.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    <programme channel="69b14863dd687227e1e4b6b2" start="20261217192300 +0000" stop="20261217210000 +0000">
+        <title>Seaquest</title>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/69b14863dd687227e1e4b6b2/featuredImage_1774343171601.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
     <programme channel="6a3160eae022927e1c9eb429" start="20261217164901 +0000" stop="20261217174203 +0000">
         <title>Star Trek: The Next Generation</title>
@@ -20429,15 +20259,10 @@ Wohnen, Reisen, Mode und Gesundheit.</desc>
         <desc>Picard reist in die Vergangenheit, Gegenwart und Zukunft, um die Zerstörung der Menschheit durch seine eigenen Taten abzuwenden.</desc>
         <icon src="https://images.pluto.tv/series/697a0850cd24a9501e1b3b61/tile_1785359161578.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="6a3160eae022927e1c9eb429" start="20261217192806 +0000" stop="20261217202109 +0000">
-        <title>Star Trek: The Next Generation</title>
-        <desc>Picard reist in die Vergangenheit, Gegenwart und Zukunft, um die Zerstörung der Menschheit durch seine eigenen Taten abzuwenden.</desc>
-        <icon src="https://images.pluto.tv/series/697a0850cd24a9501e1b3b61/tile_1785359161578.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="6a3160eae022927e1c9eb429" start="20261217202109 +0000" stop="20261217211442 +0000">
-        <title>Star Trek: The Next Generation</title>
-        <desc>Während die Enterprise auf der Erde gewartet wird, besuchen die Besatzungsmitglieder ihre Familien und Picard tritt seinem eifersüchtigen Bruder gegenüber.</desc>
-        <icon src="https://images.pluto.tv/series/697a0850cd24a9501e1b3b61/tile_1785359161578.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    <programme channel="6a3160eae022927e1c9eb429" start="20261217192806 +0000" stop="20261217210000 +0000">
+        <title>Pluto TV Star Trek: Picards Scharfsinn</title>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/6a3160eae022927e1c9eb429/featuredImage_1785149206402.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
     <programme channel="6a43d781500fdfdb6975e97c" start="20261217163429 +0000" stop="20261217170842 +0000">
         <title>Star Trek: Short Treks: Der hellste Stern  &amp;  Der Entfesslungskünstler</title>
@@ -20474,15 +20299,10 @@ Wohnen, Reisen, Mode und Gesundheit.</desc>
         <desc>An Bord der U.S.S. Discovery trifft Fähnrich Tilly (Mary Wiseman) auf einen unerwarteten Besucher in Not. Doch dieses unwahrscheinlice Paar hat vielleicht mehr gemeinsam, als es scheint.</desc>
         <icon src="https://images.pluto.tv/series/65ae3556debc810013c6aa8a/tile_1790722443794.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="6a43d781500fdfdb6975e97c" start="20261217190019 +0000" stop="20261217200501 +0000">
-        <title>Star Trek: Discovery: Under the Twin Moons</title>
-        <desc>Auf Sarus letzter Mission als Captain Burnhams Nummer Eins begibt sich das Team auf einen scheinbar verlassenen Planeten, um nach dem vielleicht größten Schatz der Galaxis zu suchen.</desc>
-        <icon src="https://images.pluto.tv/series/616002ca274dc7001a6f547d/tile_1793012041398.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
-    </programme>
-    <programme channel="6a43d781500fdfdb6975e97c" start="20261217200501 +0000" stop="20261217211222 +0000">
-        <title>Star Trek: Discovery: Jinaal</title>
-        <desc>Auf Trill müssen Captain Burnham, Book und Culber eine gefährliche Prüfung bestehen, um sich des nächsten Hinweises würdig zu erweisen. Adira freundet sich wieder mit Gray an. Sarus Verlobung mit T'Rina erschwert seinen ersten Tag als Botschafter.</desc>
-        <icon src="https://images.pluto.tv/series/616002ca274dc7001a6f547d/tile_1793012041398.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    <programme channel="6a43d781500fdfdb6975e97c" start="20261217190019 +0000" stop="20261217210000 +0000">
+        <title>Star Trek: Discovery</title>
+        <desc>no info available</desc>
+        <icon src="https://images.pluto.tv/channels/6a43d781500fdfdb6975e97c/featuredImage_1786036798231.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
     </programme>
     <programme channel="5ad9b8551b95267e225e59c1" start="20261217165123 +0000" stop="20261217174356 +0000">
         <title>Geo-Reportage: Åland-Archipel - Warten auf das Eis</title>
@@ -29586,6 +29406,11 @@ Wohnen, Reisen, Mode und Gesundheit.</desc>
         <desc>Das ganze Spiel der BVB-Frauen gegen Rhenania Bottrop am 8. Spieltag der Regionalliga West Saison 2026/27 zum Nachschauen.</desc>
         <icon src="https://images.pluto.tv/series/6acdffb87102b85b825eacb2/tile_1791885241865.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
+    <programme channel="66337ea1307fa300082c28a0" start="20261218060741 +0000" stop="20261218082446 +0000">
+        <title>Vorwärts Spoho Köln vs. BVB-Frauen - Regionalliga West Saison 2026/27, 9. Spieltag</title>
+        <desc>Das ganze Spiel der BVB-Frauen gegen Vorwärts Spoho Köln am 9. Spieltag der Regionalliga West Saison 2026/27 zum Nachschauen.</desc>
+        <icon src="https://images.pluto.tv/series/6ad7ac333830afefd51c47fa/tile_1794381483334.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
     <programme channel="66a244d5cd0d3100083b1e47" start="20261218005152 +0000" stop="20261218014416 +0000">
         <title>Eine himmlische Familie</title>
         <desc>Als eine Kirche in einem afroamerikanischen Viertel bis auf die Grundmauern niederbrennt, spüren die Camdens den glühenden Rassismus direkt vor ihrer Haustür.</desc>
@@ -33357,155 +33182,845 @@ Bei Talk?Now! siehst du Talks und Videopdcasts rund um die Uhr aus allen Bereich
         <desc>Jane ruiniert ungewollt Rafaeles Chancen, die Schanklizenz des Hotels zurückzubekommen, doch um die Sache wiedergutzumachen, verpasst sie die Osterfeierlichkeiten der Villanuevas.</desc>
         <icon src="https://images.pluto.tv/series/6af4532191efa72000466f8e/tile_1794396961984.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="5c5c3b948002db3c3e0b262e" start="20261218010000 +0000" stop="20261218050000 +0000">
-        <title>Pluto TV Movies</title>
-        <desc>no info available</desc>
-        <icon src="https://images.pluto.tv/channels/5c5c3b948002db3c3e0b262e/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
+    <programme channel="5c5c3b948002db3c3e0b262e" start="20261217234547 +0000" stop="20261218013530 +0000">
+        <title>Dark Angel</title>
+        <desc>Detective Jack Caine (Dolph Lundgren) dachte, er hätte schon alles gesehen, als jemand - oder etwas - Drogen aus menschlichen Körpern fabriziert. Zusammen mit seinem FBI-Partner wird Caine dieses Alien nach Hause schicken - in einem Leichensack!</desc>
+        <icon src="https://images.pluto.tv/series/6ab38b39b60195e27ee2d43e/tile_1790151518408.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="5cb5d043a461406ffe3fb2de" start="20261218010000 +0000" stop="20261218050000 +0000">
-        <title>Telenovela ZDF</title>
-        <desc>no info available</desc>
-        <icon src="https://images.pluto.tv/channels/5cb5d043a461406ffe3fb2de/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
+    <programme channel="5c5c3b948002db3c3e0b262e" start="20261218013530 +0000" stop="20261218035215 +0000">
+        <title>Amityville Horror</title>
+        <desc>Die Durchschnittsfamilie Lutz wird von ihrem neuen Haus auf Long Island heimgesucht ... welches von Dämonen besessen ist.</desc>
+        <icon src="https://images.pluto.tv/series/6abba5703830afefd59cdc51/tile_1790682481630.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="5dc287ce3086a20009f5024c" start="20261218010000 +0000" stop="20261218050000 +0000">
-        <title>Pluto TV Romance</title>
-        <desc>no info available</desc>
-        <icon src="https://images.pluto.tv/channels/5dc287ce3086a20009f5024c/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
+    <programme channel="5c5c3b948002db3c3e0b262e" start="20261218035215 +0000" stop="20261218053915 +0000">
+        <title>Der Bürotrottel</title>
+        <desc>Morty S. Tashman gibt sich als Studiopostbote aus, um jegliche Art von fragwürdiger oder unehrlicher Aktivität an seinen Boss weiterzuleiten. Doch hinter praktisch alle Eskapaden und Streiche, die Morty aufdeckt, steckt er selbst!</desc>
+        <icon src="https://images.pluto.tv/series/61a9e40091347f001333081b/tile_1779129361703.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="5dde47b63585b500099f74ec" start="20261218010000 +0000" stop="20261218050000 +0000">
-        <title>Pluto TV Kultfilme</title>
-        <desc>no info available</desc>
-        <icon src="https://images.pluto.tv/channels/5dde47b63585b500099f74ec/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
+    <programme channel="5cb5d043a461406ffe3fb2de" start="20261218004734 +0000" stop="20261218013734 +0000">
+        <title>Hanna – Folge deinem Herzen: Folge 032</title>
+        <desc>Hanna rätselt beunruhigt, ob es einen Zusammenhang zwischen dem Brief der Geliebten ihres Vaters und dem Tod ihrer Mutter gibt. Sie will ihre Zweifel schon wieder beseitigen, da erfährt sie von Onkel Richard die wahren Todesumstände ihrer Mutter.</desc>
+        <icon src="https://images.pluto.tv/series/5cff72501462a9ddb5cbdfa0/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="5e7de99bc5200300072e971a" start="20261218010000 +0000" stop="20261218050000 +0000">
-        <title>Sanctuary</title>
-        <desc>no info available</desc>
-        <icon src="https://images.pluto.tv/channels/5e7de99bc5200300072e971a/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
+    <programme channel="5cb5d043a461406ffe3fb2de" start="20261218013734 +0000" stop="20261218022734 +0000">
+        <title>Hanna – Folge deinem Herzen: Folge 033</title>
+        <desc>Dank Maximilian kann Hanna ihrer Wut über die neuesten Erkenntnisse hinsichtlich der Affäre ihres Vaters zunächst freien Lauf lassen. Dass diese Affäre ihre Mutter offensichtlich in den Selbstmord getrieben hat, kann Hanna jedoch nicht verwinden.</desc>
+        <icon src="https://images.pluto.tv/series/5cff72501462a9ddb5cbdfa0/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="60ed498c4248a400077c0b9d" start="20261218010000 +0000" stop="20261218050000 +0000">
-        <title>Pluto TV Sci-Fi</title>
-        <desc>no info available</desc>
-        <icon src="https://images.pluto.tv/channels/60ed498c4248a400077c0b9d/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
+    <programme channel="5cb5d043a461406ffe3fb2de" start="20261218022734 +0000" stop="20261218031734 +0000">
+        <title>Hanna – Folge deinem Herzen: Folge 034</title>
+        <desc>Hannas Entschluss, den Fischerkrug zu verlassen, stößt bei Gitti und Alexandra auf wenig Verständnis. Doch erst Maximilian kann Hanna aufhalten und sie zum Nachdenken bewegen.</desc>
+        <icon src="https://images.pluto.tv/series/5cff72501462a9ddb5cbdfa0/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="6152ee71bf99590007893a11" start="20261218010000 +0000" stop="20261218050000 +0000">
-        <title>Pluto TV Star Trek</title>
-        <desc>no info available</desc>
-        <icon src="https://images.pluto.tv/channels/6152ee71bf99590007893a11/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
+    <programme channel="5cb5d043a461406ffe3fb2de" start="20261218031734 +0000" stop="20261218040734 +0000">
+        <title>Hanna – Folge deinem Herzen: Folge 035</title>
+        <desc>Hannas Zukunftspläne schweißen die Freundinnen wieder zusammen. Doch als Hanna Julius Stern um Rat wegen des neuen Fischerkrug-Konzeptes fragen möchte, versucht Alexandra zu verhindern, dass Hanna und "Julius" sich treffen.</desc>
+        <icon src="https://images.pluto.tv/series/5cff72501462a9ddb5cbdfa0/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="615c1e5ce3039400070a0547" start="20261218010000 +0000" stop="20261218050000 +0000">
-        <title>MOVIEDOME</title>
-        <desc>no info available</desc>
-        <icon src="https://images.pluto.tv/channels/615c1e5ce3039400070a0547/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
+    <programme channel="5cb5d043a461406ffe3fb2de" start="20261218040734 +0000" stop="20261218045734 +0000">
+        <title>Hanna – Folge deinem Herzen: Folge 036</title>
+        <desc>Hanna und Maximilian erkennen, dass sie ihrer Liebe nicht entkommen können und die Umwege des Schicksals sie wieder zusammen geführt haben. Alexandra ist entsetzt.</desc>
+        <icon src="https://images.pluto.tv/series/5cff72501462a9ddb5cbdfa0/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="622f487722d9d400075f74dd" start="20261218010000 +0000" stop="20261218050000 +0000">
-        <title>Ein Engel auf Erden</title>
-        <desc>no info available</desc>
-        <icon src="https://images.pluto.tv/channels/622f487722d9d400075f74dd/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
+    <programme channel="5cb5d043a461406ffe3fb2de" start="20261218045734 +0000" stop="20261218054734 +0000">
+        <title>Hanna – Folge deinem Herzen: Folge 037</title>
+        <desc>Hanna hat Angst, Alexandra zu verlieren, da diese tatsächlich daran denkt, Schönroda zu verlassen und den gemeinsamen Traum vom Restaurant aufzugeben. Doch der Abschied der Freundinnen entpuppt sich als Neuanfang.</desc>
+        <icon src="https://images.pluto.tv/series/5cff72501462a9ddb5cbdfa0/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="6305ca798bd95300072d2f93" start="20261218010000 +0000" stop="20261218050000 +0000">
-        <title>Filmgold</title>
-        <desc>no info available</desc>
-        <icon src="https://images.pluto.tv/channels/6305ca798bd95300072d2f93/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
+    <programme channel="5dc287ce3086a20009f5024c" start="20261217232120 +0000" stop="20261218010020 +0000">
+        <title>Runaway Romance</title>
+        <desc>Ann Stanway ist in Hollywood dank ihrer Cateringfirma ein Star geworden. Doch als ihr Freund Scott - Hauptdarsteller einer Reality TV-Show, für die sie kocht - sie nach zweijähriger...</desc>
+        <icon src="https://images.pluto.tv/series/6229c7cb956df9001a7dad2c/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="642ad2127ef83900085f8910" start="20261218010000 +0000" stop="20261218050000 +0000">
-        <title>Mork vom Ork</title>
-        <desc>no info available</desc>
-        <icon src="https://images.pluto.tv/channels/642ad2127ef83900085f8910/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
+    <programme channel="5dc287ce3086a20009f5024c" start="20261218010020 +0000" stop="20261218025405 +0000">
+        <title>Eine Wie Keine</title>
+        <desc>In dieser Liebeskomödie spielt Freddie Prinze Jr. eine Sportskanone. Er wettet, er könne jedes Mädchen zur Ballkönigin machen. Das Schicksal greift für die Streberin Laney (Rachael Leigh Cook) ein und verwandelt den Betrug in eine Liebesgeschichte.</desc>
+        <icon src="https://images.pluto.tv/series/661cd622d90eb10013a89989/tile_1785965762045.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="64be7398e4391c0008cdedfe" start="20261218010000 +0000" stop="20261218050000 +0000">
-        <title>Pluto TV Bud &amp; Terence</title>
-        <desc>no info available</desc>
-        <icon src="https://images.pluto.tv/channels/64be7398e4391c0008cdedfe/featuredImage_1776936976930.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
+    <programme channel="5dc287ce3086a20009f5024c" start="20261218025405 +0000" stop="20261218043405 +0000">
+        <title>Ein Bräutigam zu viel</title>
+        <desc>Georgie ist mit dem prominenten und reichen plastischen Chirurgen Dr. Hamilton verlobt. Doch je näher die Hochzeit rückt, desto größer werden Georgies Zweifel. Kurz vor der Hochzeit trifft sie Luke. Gibt es bald Ärger im...</desc>
+        <icon src="https://images.pluto.tv/series/60e2e32cc567be0013a81cd9/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="65004605110545000842035d" start="20261218010000 +0000" stop="20261218050000 +0000">
-        <title>Pluto TV Action</title>
-        <desc>no info available</desc>
-        <icon src="https://images.pluto.tv/channels/65004605110545000842035d/featuredImage_1779087603285.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
+    <programme channel="5dc287ce3086a20009f5024c" start="20261218043405 +0000" stop="20261218062205 +0000">
+        <title>Until she came along</title>
+        <desc>Das Leben von Ben könnte nicht besser sein: Ein gut bezahlter Job, Freunde, Partys, hinreißende Frauen und nichts, das ihn bindet. Als er jedoch seine alte Schulfreundin Alex...</desc>
+        <icon src="https://images.pluto.tv/series/6310c0d1bc1f1600132c2802/tile_1767788105375.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="652e7582cc7abc0008439bfe" start="20261218010000 +0000" stop="20261218050000 +0000">
+    <programme channel="5dde47b63585b500099f74ec" start="20261217231505 +0000" stop="20261218010305 +0000">
+        <title>Warlock - Satans Sohn kehrt zurück</title>
+        <desc>Der böse Warlock ist zurückgekehrt und sucht sechs magische Runensteine, um Satan zu beschwören. Doch eine Gruppe mächtiger Druiden weiß von dem finsteren Plan, und nun liegt es an ihnen, den Warlock zu besiegen und das Armageddon abzuwehren.</desc>
+        <icon src="https://images.pluto.tv/series/64ef4b642daa2c0013255856/tile_1778622481256.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="5dde47b63585b500099f74ec" start="20261218010305 +0000" stop="20261218025153 +0000">
+        <title>Poltergeist 2: Die Andere Seite</title>
+        <desc>In dieser gruseligen Fortsetzung von „Poltergeist“ hat die Familie Freeling ein neues Zuhause gefunden, doch die Geister der Toten sind immer noch wild entschlossen, Carol Anne, die hellsehende Tochter der Freelings, auf die "andere Seite" zu locken.</desc>
+        <icon src="https://images.pluto.tv/series/6abba2a9b60195e27e1bead1/tile_1790681770151.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="5dde47b63585b500099f74ec" start="20261218025153 +0000" stop="20261218044527 +0000">
+        <title>Der Todesmutige</title>
+        <desc>Cornel Wilde ist Man, der große weiße Jäger, dessen Safari von einem erzürnten Stamm ausgelöscht wird. Beeindruckt von seinem Mut geben sie ihm eine "Löwenchance", um ihm den Tod zu ersparen.</desc>
+        <icon src="https://images.pluto.tv/series/6ab11971a586c4b3c93e55e4/tile_1789991282174.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="5dde47b63585b500099f74ec" start="20261218044527 +0000" stop="20261218063927 +0000">
+        <title>König der heißen Rhythmen</title>
+        <desc>Elvis spielt einen Karate-Biker, der als Handlanger auf dem Rummelplatz angeheuert wird.</desc>
+        <icon src="https://images.pluto.tv/series/6041ea1fe7c979001a897f63/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="5e7de99bc5200300072e971a" start="20261218004418 +0000" stop="20261218013338 +0000">
+        <title>Sanctuary: Dem Untergang geweiht (Teil 2)</title>
+        <desc>Großes Serienfinale: Die SCIU umzingelt die neu gegründete Stadt der Abnormen mit einem tödlichen, elektrischen Zaun, um sie an der Flucht zu hindern.</desc>
+        <icon src="https://images.pluto.tv/series/5e7df5544f626f001a4b4310/tile_1790144641739.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="5e7de99bc5200300072e971a" start="20261218013338 +0000" stop="20261218022434 +0000">
+        <title>Sanctuary: In Sicherheit (Teil 1)</title>
+        <desc>Während Dr. Helen Magnus einen Jungen mit gefährlichen Kräften verfolgt, trifft sie auf Will Zimmerman. Zimmerman ist ein ansässiger Psychiater, der dem Anschein nach alle Kriterien erfüllt, ihr neuer Schützling zu werden.</desc>
+        <icon src="https://images.pluto.tv/series/5e7df5544f626f001a4b4310/tile_1790144641739.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="5e7de99bc5200300072e971a" start="20261218022434 +0000" stop="20261218031220 +0000">
+        <title>Sanctuary: In Sicherheit (Teil 2)</title>
+        <desc>Will Zimmerman wird immer mehr in die mysteriöse Welt von Dr. Helen Magnus gezogen und sieht sich mit seiner tiefsten Angst konfrontiert. An einem anderen Ort nähern sich Truppen dem Ziel ihrer Jagd.</desc>
+        <icon src="https://images.pluto.tv/series/5e7df5544f626f001a4b4310/tile_1790144641739.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="5e7de99bc5200300072e971a" start="20261218031220 +0000" stop="20261218040015 +0000">
+        <title>Sanctuary: Fata Morgana</title>
+        <desc>Dr. Helen Magnus und ihre Begleiter reisen in den Norden Schottlands um drei Frauen in einer uralten Gruft zu finden. Diese sollen zurück in das Quartier der Sanctuary für Studien gebracht werden.</desc>
+        <icon src="https://images.pluto.tv/series/5e7df5544f626f001a4b4310/tile_1790144641739.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="5e7de99bc5200300072e971a" start="20261218040015 +0000" stop="20261218044757 +0000">
+        <title>Sanctuary: Der Nomade</title>
+        <desc>Während das Sanctuary-Team einer Reihe von Einbrüchen auf den Grund geht, trifft es auf eine Gruppe Diebe, die, so hat es den Anschein, eine seltsame Fähigkeit besitzen.</desc>
+        <icon src="https://images.pluto.tv/series/5e7df5544f626f001a4b4310/tile_1790144641739.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="5e7de99bc5200300072e971a" start="20261218044757 +0000" stop="20261218044857 +0000">
+        <title>Alle Folgen immer hier ab 20:15 Uhr</title>
+        <desc>Sanctuary ist eine Organisation, die im Verborgenen, unerklärlichen Phänomenen nachgeht und übernatürliche Lebewesen ausfindig macht. Die spannenden und übersinnlichen Abenteuer des Sanctuary könnt ihr jeden Abend ab 22 Uhr auf Pluto TV verfolgen.</desc>
+        <icon src="https://images.pluto.tv/series/6ab4fdfa6d62a56d3b8405aa/tile_1790246579681.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="5e7de99bc5200300072e971a" start="20261218044857 +0000" stop="20261218053649 +0000">
+        <title>Sanctuary: Das Erbe des Vampirs (Teil 1)</title>
+        <desc>Dr. Magnus ihr Team müssen sich mit der Möglichkeit eines internationalen biologischen Kriegs auseinandersetzen, als ein Virus die Abnormalen infiziert und diese Menschen angreifen lässt.</desc>
+        <icon src="https://images.pluto.tv/series/5e7df5544f626f001a4b4310/tile_1790144641739.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="60ed498c4248a400077c0b9d" start="20261218001715 +0000" stop="20261218033716 +0000">
+        <title>The Invaders - Invasion aus dem All</title>
+        <desc>Ein Mann namens Nolan Wood versucht, eine Invasion der Erde durch als Menschen getarnte Außerirdische zu stoppen.</desc>
+        <icon src="https://images.pluto.tv/series/66433355c306f10014e28bc0/tile_1768002794105.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="60ed498c4248a400077c0b9d" start="20261218033716 +0000" stop="20261218045352 +0000">
+        <title>Halo: The Fall Of Reach</title>
+        <desc>Animated series adapted from the original book, Halo: The Fall of Reach. It's an explanation and backstory of the shaping and creation of Spartan 117, The Master Chief.</desc>
+        <icon src="https://images.pluto.tv/series/6a1d9a38812ca10016173671/tile_1780324921673.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="60ed498c4248a400077c0b9d" start="20261218045352 +0000" stop="20261218064248 +0000">
+        <title>Robocop: The Series (Daytime): The Future of Law Enforcement</title>
+        <desc>RoboCop is back to bring justice to Delta City. While investigating the murders of several homeless people, he discovers the city's darkest secrets.</desc>
+        <icon src="https://images.pluto.tv/series/6639d710c2d6a90013d4bd52/tile_1778875210867.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6152ee71bf99590007893a11" start="20261218003958 +0000" stop="20261218013333 +0000">
+        <title>Star Trek: The Next Generation</title>
+        <desc>Data beginnt einen Wettlauf mit der Zeit, um eine menschliche Kolonie vor Außerirdischen zu retten.</desc>
+        <icon src="https://images.pluto.tv/series/697a0850cd24a9501e1b3b61/tile_1785359161578.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6152ee71bf99590007893a11" start="20261218013333 +0000" stop="20261218022954 +0000">
+        <title>Star Trek: Deep Space Nine: Der Parasit</title>
+        <desc>Auf einem schwer beschädigten Schiff findet die Besatzung der DS9 als einzige Überlebende die Polizistin Ty Kajada. Sie sollte den Schwerverbrecher Rao Vantika bewachen.</desc>
+        <icon src="https://images.pluto.tv/series/65cf176892556900136d78ac/tile_1793034361518.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6152ee71bf99590007893a11" start="20261218022954 +0000" stop="20261218025849 +0000">
+        <title>Star Trek: Lower Decks</title>
+        <desc>Tendi erhält einen Spezialauftrag von Dr. T'Ana und bittet Mariner um Hilfe. Auf der USS Cerritos versucht Rutherford, einem Geheimnis der Brückencrew auf die Spur zu kommen.</desc>
+        <icon src="https://images.pluto.tv/series/6970e22351ef20e55565c17b/tile_1773855765118.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6152ee71bf99590007893a11" start="20261218025849 +0000" stop="20261218032744 +0000">
+        <title>Star Trek: Lower Decks</title>
+        <desc>Die USS Cerritos wird zu einem Planeten entsandt, um die unerklärliche Sichtung eines gefährlichen Mugatos zu untersuchen.</desc>
+        <icon src="https://images.pluto.tv/series/6970e22351ef20e55565c17b/tile_1773855765118.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6152ee71bf99590007893a11" start="20261218032744 +0000" stop="20261218035526 +0000">
+        <title>Star Trek: Lower Decks</title>
+        <desc>Mariner und Boimler versuchen, den Veranstaltungsort einer legendären Sternenflotten-Party aufzuspüren, während die Brückencrew sich mit einem verunsicherten außerirdischen Diplomaten herumschlagen muss.</desc>
+        <icon src="https://images.pluto.tv/series/6970e22351ef20e55565c17b/tile_1773855765118.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6152ee71bf99590007893a11" start="20261218035526 +0000" stop="20261218042406 +0000">
+        <title>Star Trek: Lower Decks</title>
+        <desc>Der Anomalie-Konsolidierungs-Tag auf der USS Cerritos sorgt bei den Unterdecklern für gemischte Gefühle. Captain Freeman versucht, auf der Heimatwelt der Pakled Friedensverhandlungen zu führen.</desc>
+        <icon src="https://images.pluto.tv/series/6970e22351ef20e55565c17b/tile_1773855765118.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6152ee71bf99590007893a11" start="20261218042406 +0000" stop="20261218052027 +0000">
+        <title>Star Trek: Deep Space Nine: Chula – Das Spiel</title>
+        <desc>Zum ersten Mal soll eine Delegation von Wadi aus dem Gamma-Quadranten auf Deep Space Nine empfangen werden. Doch die Fremden wollen sofort zum Spielen in Quarks Casino.</desc>
+        <icon src="https://images.pluto.tv/series/65cf176892556900136d78ac/tile_1793034361518.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="615c1e5ce3039400070a0547" start="20261217232100 +0000" stop="20261218020700 +0000">
+        <title>Gottes General - Schlacht um die Freiheit</title>
+        <desc>Im Mexiko von 1926 führen die katholischen Cristeros einen Freiheitskampf.</desc>
+        <icon src="https://images.pluto.tv/series/6b1b4cbd7c0ecd32c330736b/tile_1796951232361.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="615c1e5ce3039400070a0547" start="20261218020700 +0000" stop="20261218035000 +0000">
+        <title>Pinot Noir und ein Tropfen Liebe</title>
+        <desc>Journalistin Sam soll über eine Hochzeit berichten – doch der Bräutigam ist ihr Ex-Freund.</desc>
+        <icon src="https://images.pluto.tv/series/6b180327f759e522242fbc88/tile_1796735791511.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="615c1e5ce3039400070a0547" start="20261218035000 +0000" stop="20261218052500 +0000">
+        <title>Autobahnraser</title>
+        <desc>Ein junger Polizist klinkt sich undercover in eine Raser-Clique ein.</desc>
+        <icon src="https://images.pluto.tv/series/6b1b4cbb52dd697ca9b51014/tile_1796951230726.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="622f487722d9d400075f74dd" start="20261218000255 +0000" stop="20261218010055 +0000">
+        <title>Ein Engel auf Erden: Selbstmitleid</title>
+        <desc>Seit sie bei einem LKW-Unfall eine Behinderung davongetragen hat, schwelgt eine hawaiianische Sängerin in ihrem Elend. Jonathan hilft ihr, ihr Selbstmitleid zu überwinden.</desc>
+        <icon src="https://images.pluto.tv/series/6229c394ad8640001a45ff4e/tile_1775116801269.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="622f487722d9d400075f74dd" start="20261218010055 +0000" stop="20261218015755 +0000">
+        <title>Ein Engel auf Erden: Hoffnung für Lee - Teil 1</title>
+        <desc>Jonathan und Mark helfen einer jungen Krebspatientin namens Lee, die die Delfine retten will.</desc>
+        <icon src="https://images.pluto.tv/series/6229c394ad8640001a45ff4e/tile_1775116801269.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="622f487722d9d400075f74dd" start="20261218015755 +0000" stop="20261218025655 +0000">
+        <title>Ein Engel auf Erden: Hoffnung für Lee - Teil 2</title>
+        <desc>Lees Krebs ist jetzt in Remission. Sie macht sich wieder an die Arbeit an ihrer Kampagne zur Rettung der Delfine.</desc>
+        <icon src="https://images.pluto.tv/series/6229c394ad8640001a45ff4e/tile_1775116801269.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="622f487722d9d400075f74dd" start="20261218025655 +0000" stop="20261218035355 +0000">
+        <title>Ein Engel auf Erden: Himmlischer Fehler</title>
+        <desc>Jonathan muss einen Engel aufhalten, der auf die Erde zurückgekehrt ist, um die Ehe seines Sohnes zu zerstören.</desc>
+        <icon src="https://images.pluto.tv/series/6229c394ad8640001a45ff4e/tile_1775116801269.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="622f487722d9d400075f74dd" start="20261218035355 +0000" stop="20261218044955 +0000">
+        <title>Ein Engel auf Erden: Ganz der Vater</title>
+        <desc>Ein chauvinistischer Trainer will keinen weiblichen Wide Receiver in seiner Junior-High-Football-Mannschaft.</desc>
+        <icon src="https://images.pluto.tv/series/6229c394ad8640001a45ff4e/tile_1775116801269.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="622f487722d9d400075f74dd" start="20261218044955 +0000" stop="20261218054655 +0000">
+        <title>Ein Engel auf Erden: Der Wahlkampf</title>
+        <desc>Marks Freund, der eins sehr ehrlicher Mann ist, kandidiert für ein öffentliches Amt. Doch als sein Sohn ins Visier eines politischen Gegners gerät, droht die Situation zu eskalieren.</desc>
+        <icon src="https://images.pluto.tv/series/6229c394ad8640001a45ff4e/tile_1775116801269.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6305ca798bd95300072d2f93" start="20261218002800 +0000" stop="20261218023200 +0000">
+        <title>Frau Wirtin hat auch einen Grafen</title>
+        <desc>Die verkannte Wirtin Susanne taucht, anno 1809 in Gießen, mit ihrem Schauspieler Ferdinand wieder auf und hat viel durchzumachen, bis es ihr gelingt, sogar Napoleon zum Lachen zu bringen.</desc>
+        <icon src="https://images.pluto.tv/series/68b5a789e5ae05a8907cc4a1/tile_1756737209949.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6305ca798bd95300072d2f93" start="20261218023200 +0000" stop="20261218023900 +0000">
+        <title>4 Uhr 30</title>
+        <desc>4 Uhr 30 - Matthias Reim.</desc>
+        <icon src="https://images.pluto.tv/series/65dccaf4dfc40a00144d7cb5/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6305ca798bd95300072d2f93" start="20261218023900 +0000" stop="20261218030700 +0000">
+        <title>Fußballtrainer Wulff</title>
+        <desc>Fußballspieler Hannes Kantor geht zwei Betrügern auf den Leim. Die beiden versprechen ihm goldene Berge - gegen eine Kaution von 60000 Mark! Im letzten Moment greifen Trainer Wulff und Masseur Shorty Timmermann ein.</desc>
+        <icon src="https://images.pluto.tv/series/6ad9ed3773415cc4aecb8d39/tile_1792666936328.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6305ca798bd95300072d2f93" start="20261218030700 +0000" stop="20261218033700 +0000">
+        <title>Fußballtrainer Wulff</title>
+        <desc>Während eines Spiels ist Linksaußen Herbert Falke zusammengebrochen. Ursache: ein Schluck aus Masseur Shortys Pulle. Shorty bestreitet heftig, ein Aufputschmittel in den Tee getan zu haben. Kann Wulff Klarheit schaffen?</desc>
+        <icon src="https://images.pluto.tv/series/6ad9ed3773415cc4aecb8d39/tile_1792666936328.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6305ca798bd95300072d2f93" start="20261218033700 +0000" stop="20261218052300 +0000">
+        <title>Die Zwillingsschwestern aus Tirol</title>
+        <desc>Der Gastwirt Franz Gmeiner möchte in dem kleinen Tiroler Skiort Reith eine Seilbahn errichten lassen, um mehr Touristen in die Gegend zu locken. Dazu benötigt er aber die finanzielle Unterstützung der Hotelbesitzerin Moser.</desc>
+        <icon src="https://images.pluto.tv/series/65cfcd465c25f60013a8d6e7/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="642ad2127ef83900085f8910" start="20261218005803 +0000" stop="20261218012603 +0000">
+        <title>Mork vom Ork: Exidors Exzentrik-Boutique</title>
+        <desc>Mork kauft Mearth Unmengen an Geschenken, um sicherzustellen, dass er glücklich ist. Doch als Mindy ihm befiehlt, sie zurückzugeben, um Mearth nicht zu sehr zu verwöhnen, zieht ihr ungewöhnlicher Nachwuchs den Schluss, dass sie ihn nicht mehr lieben.</desc>
+        <icon src="https://images.pluto.tv/series/645ce838274ca8001ad79d32/tile_1785879721632.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="642ad2127ef83900085f8910" start="20261218012603 +0000" stop="20261218015403 +0000">
+        <title>Mork vom Ork: Supermork</title>
+        <desc>Mearth hasst seinen ersten Schultag auf dem Planeten Ork so sehr, dass Mork und Mindy ihn zur Ork-Prep begleiten, wo Morks uralter Lehrer – der wie ein Kind aussieht – immer noch ein strenges Regiment führt.</desc>
+        <icon src="https://images.pluto.tv/series/645ce838274ca8001ad79d32/tile_1785879721632.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="642ad2127ef83900085f8910" start="20261218015403 +0000" stop="20261218022203 +0000">
+        <title>Mork vom Ork: Ein Dachschaden</title>
+        <desc>Mindy, die ohnehin schon fürchtet, ihren Job beim Fernsehsender zu verlieren, ahnt Schlimmes, als Mork und Mearth versehentlich einen Gedankenaustausch durchführen und Mindy Mearth in Morks Körper mitnehmen muss, um ihren neuen Boss kennenzulernen.</desc>
+        <icon src="https://images.pluto.tv/series/645ce838274ca8001ad79d32/tile_1785879721632.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="642ad2127ef83900085f8910" start="20261218022203 +0000" stop="20261218025003 +0000">
+        <title>Mork vom Ork: Mork in der Fahrschule</title>
+        <desc>Mork, der panische Angst hat, weil er davon überzeugt ist, dass sein Fahrprüfer eine Inkarnation des Teufels ist, legt mit dem Auto, in dem auch Mindy und Mearth sitzen, einen spektakulären Side Wheelie auf dem Verkehrsübungsplatz hin.</desc>
+        <icon src="https://images.pluto.tv/series/645ce838274ca8001ad79d32/tile_1785879721632.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="642ad2127ef83900085f8910" start="20261218025003 +0000" stop="20261218031803 +0000">
+        <title>Mork vom Ork: Morks Gedächtnisschwund</title>
+        <desc>Als Mork den ihm erteilten Auftrag, seinem Planeten Bericht zu erstatten, wegen familiärer Verpflichtungen vernachlässigt, lässt der rachsüchtige Orson auf Ork alle Erinnerungen, die Mork auf der Erde gesammelt hat, verschwinden.</desc>
+        <icon src="https://images.pluto.tv/series/645ce838274ca8001ad79d32/tile_1785879721632.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="642ad2127ef83900085f8910" start="20261218031803 +0000" stop="20261218034603 +0000">
+        <title>Mork vom Ork: Midas Mork</title>
+        <desc>Alles, was Mork berührt, wird zu Gold, als er herausfindet, wie man das Edelmetall aus Polyester herstellt – also kauft er Mindy eine 60-Zimmer-Villa mit Stall für ihr neues Pferd und heuert Tennisstar dazu Tracy Austin an, Sohn Mearth zu trainieren.</desc>
+        <icon src="https://images.pluto.tv/series/645ce838274ca8001ad79d32/tile_1785879721632.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="642ad2127ef83900085f8910" start="20261218034603 +0000" stop="20261218041403 +0000">
+        <title>Mork vom Ork: Der elektrische Diktator</title>
+        <desc>Mork verwendet Bauteile vom Ork, um einen Heimcomputer namens Milt zusammenzubauen, der allerdings so raffiniert und tyrannisch ist, dass er beschließt, sowohl seinen Schöpfer als auch Mindy und Mearth als Geiseln zu nehmen.</desc>
+        <icon src="https://images.pluto.tv/series/645ce838274ca8001ad79d32/tile_1785879721632.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="642ad2127ef83900085f8910" start="20261218041403 +0000" stop="20261218044103 +0000">
+        <title>Mork vom Ork: Auf der Flucht (Teil 1)</title>
+        <desc>Mork ist überglücklich, dass er und Mindy endlich die Seele baumeln lassen können, als er den Außerirdischen Kalnik vom Neptun kennenlernt, der offenbar ebenfalls mit einer Erdenbürgerin verheiratet ist – und die vier scheinen alles gemeinsam zu haben.</desc>
+        <icon src="https://images.pluto.tv/series/645ce838274ca8001ad79d32/tile_1785879721632.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="642ad2127ef83900085f8910" start="20261218044103 +0000" stop="20261218050803 +0000">
+        <title>Mork vom Ork: Auf der Flucht (Teil 3)</title>
+        <desc>Mork und Mindy unternehmen versehentlich eine Reise in die Vergangenheit und landen in der Steinzeit, als Mork seine magischen, rubinroten Zeitreiseschuhe anzieht, um dem bösen Kalnik vom Neptun zu entkommen.</desc>
+        <icon src="https://images.pluto.tv/series/645ce838274ca8001ad79d32/tile_1785879721632.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="64be7398e4391c0008cdedfe" start="20261218005530 +0000" stop="20261218024630 +0000">
+        <title>Die Miami Cops</title>
+        <desc>Zwei Polizisten, die gute Freunde sind, fahren nach Miami. Sie sind einem Sträfling auf der Spur, der nach seiner Entlassung aus dem Gefängnis die riesige Beute eines Raubüberfalls von vor zehn Jahren wiederbeschaffen will.</desc>
+        <icon src="https://images.pluto.tv/series/6a0aff4fffc66442897f870e/tile_1779105616382.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="64be7398e4391c0008cdedfe" start="20261218024630 +0000" stop="20261218043648 +0000">
+        <title>Banana Joe</title>
+        <desc>Bud Spencer spielt Banana Joe, einen Bananenhändler, der ein Dorf und seine Bewohner vor den Machenschaften eines zwielichtigen Typen verteidigt.</desc>
+        <icon src="https://images.pluto.tv/series/6a0aff4dffc66442897f147c/tile_1779105613781.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="64be7398e4391c0008cdedfe" start="20261218043648 +0000" stop="20261218063644 +0000">
+        <title>Der Supercop</title>
+        <desc>Terence Hill spielt den Polizisten Dave Speed, einen Beamten aus Miami, der nach einem Unfall über Superkräfte verfügt und es mit einer Bande von Geldfälschern zu tun hat.</desc>
+        <icon src="https://images.pluto.tv/series/6a0aff54ffc6644289805b9d/tile_1779105621866.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="65004605110545000842035d" start="20261217231519 +0000" stop="20261218010037 +0000">
+        <title>Der Mann mit dem Karateschlag</title>
+        <desc>Ein Totgeglaubter jagt einen Frauenmörder: Eastern-Thriller aus Hongkong und Thailand von 1973, in Deutschland als „Der Mann mit dem Karateschlag“ gestartet.</desc>
+        <icon src="https://images.pluto.tv/series/6adafd81a81574289445cf51/tile_1792736655194.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="65004605110545000842035d" start="20261218010037 +0000" stop="20261218024330 +0000">
+        <title>Airplane vs. Volcano</title>
+        <desc>Ein Passagierflugzeug ist zwischen ausbrechenden Vulkanen gefangen. Ohne funktionierende Crew kämpfen die Insassen verzweifelt ums Überleben.</desc>
+        <icon src="https://images.pluto.tv/series/6accb3da78e140e3e4f7438f/tile_1791800346995.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="65004605110545000842035d" start="20261218024330 +0000" stop="20261218043931 +0000">
+        <title>A Hero Never Dies</title>
+        <desc>Jack und Martin sind Mitglieder zweier rivalisierender Banden inmitten eines Triadenkrieges. Während eines Aufeinandertreffens in einem Hotel werden beide bei einer wilden Schießerei schwer verletzt und in ein Krankenhaus eingeliefert.</desc>
+        <icon src="https://images.pluto.tv/series/6ac7764ac13ead62207e1f59/tile_1791456843765.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="65004605110545000842035d" start="20261218043931 +0000" stop="20261218064203 +0000">
+        <title>Zwei bärenstarke Typen</title>
+        <desc>Um der Polizei zu entkommen, geben sich zwei Kleinkriminelle am Flughafen als Passagiere aus und geraten dabei in eine geheime CIA-Mission.</desc>
+        <icon src="https://images.pluto.tv/series/6a0afc734a77e2cd15ce09de/tile_1779104883907.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="652e7582cc7abc0008439bfe" start="20261217235203 +0000" stop="20261218012323 +0000">
+        <title>Goodbye, Bruce Lee - Sein letztes Spiel mit dem Tod</title>
+        <desc>Ein junger Mann ist in einen Geldbetrug verwickelt. Als er sich weigert, das Geld zurückzugeben, entführen die Antagonisten seine Freundin und halten sie im Turm des Todes als Geisel.</desc>
+        <icon src="https://images.pluto.tv/series/66433206af79c70013e4613a/tile_1768002123495.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="652e7582cc7abc0008439bfe" start="20261218012323 +0000" stop="20261218031054 +0000">
+        <title>Die gelbe Hölle des Shaolin</title>
+        <desc>Nach der Auslöschung seiner Familie zieht ein Beamter mit seinem kleinen Neffen auf Rachefeldzug gegen eine Banditensippe. Klassischer Eastern von 1978.</desc>
+        <icon src="https://images.pluto.tv/series/6af6bb1179033746264f17f5/tile_1794554641824.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="652e7582cc7abc0008439bfe" start="20261218031054 +0000" stop="20261218045146 +0000">
+        <title>Bruce Lee - Rache ohne Gesetz DE</title>
+        <desc>Kwang Wei und seine drei Freunde tauchen am Wochenende nach Korallenbänken. Aber anstatt der Korallen finden sie Kisten mit Gold, die am Meeresboden versteckt wurden. Sie beschließen den Fund geheim zu halten.</desc>
+        <icon src="https://images.pluto.tv/series/66869e389322c00013dac1ed/tile_1767835807263.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="652e7582cc7abc0008439bfe" start="20261218045146 +0000" stop="20261218050146 +0000">
         <title>Pluto TV Kumite</title>
-        <desc>no info available</desc>
-        <icon src="https://images.pluto.tv/channels/652e7582cc7abc0008439bfe/featuredImage_1792572109572.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
+        <desc>Shaolin, Shootouts und Kugelgewitter: Willkommen in der Arena für asiatische Action und Kampfkunst. Lerne von weisen Meistern und überlebe atemberaubende Martial-Arts-Duelle, Nunchuku inklusive.</desc>
+        <icon src="https://images.pluto.tv/series/6ad875e2a0c7adad774c0466/tile_1792571579722.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="65a67d200c7ff50008cb131a" start="20261218010000 +0000" stop="20261218050000 +0000">
-        <title>Star Trek: Deep Space Nine</title>
-        <desc>no info available</desc>
-        <icon src="https://images.pluto.tv/channels/65a67d200c7ff50008cb131a/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
+    <programme channel="65a67d200c7ff50008cb131a" start="20261218002819 +0000" stop="20261218012447 +0000">
+        <title>Star Trek: Deep Space Nine: Unter Verdacht</title>
+        <desc>Als Ibudan, ein skrupelloser Schwarzmarkthändler, auf der Deep Space Nine auftaucht, gerät er sogleich in einen heftigen Streit mit Odo. Der kennt den Hehler von früher und hat keine hohe Meinung von ihm.</desc>
+        <icon src="https://images.pluto.tv/series/65cf176892556900136d78ac/tile_1793034361518.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="66337de656fc840008ff7a65" start="20261218010000 +0000" stop="20261218050000 +0000">
-        <title>Pluto TV Kult Comedies</title>
-        <desc>no info available</desc>
-        <icon src="https://images.pluto.tv/channels/66337de656fc840008ff7a65/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
+    <programme channel="65a67d200c7ff50008cb131a" start="20261218012447 +0000" stop="20261218022114 +0000">
+        <title>Star Trek: Deep Space Nine: Babel</title>
+        <desc>O'Brien aktiviert aus Versehen einen alten Virus im Nahrungsmittelverteilersystem von DS9. Der Killervirus attackiert das Sprachzentrum der Menschen und tötet sie dann. Kira versucht so schnell wie möglich Hilfe zu holen: Sie reist nach Bajor.</desc>
+        <icon src="https://images.pluto.tv/series/65cf176892556900136d78ac/tile_1793034361518.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="663a163f8ea5560008a3f234" start="20261218010000 +0000" stop="20261218050000 +0000">
+    <programme channel="65a67d200c7ff50008cb131a" start="20261218022114 +0000" stop="20261218031743 +0000">
+        <title>Star Trek: Deep Space Nine: Tosk, der Gejagte</title>
+        <desc>Als ein beschädigtes Schiff durch das Wurmloch kommt und an DS9 andockt, bekommt es die Mannschaft mit einem seltsamen Wesen zu tun: Tosk.</desc>
+        <icon src="https://images.pluto.tv/series/65cf176892556900136d78ac/tile_1793034361518.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="65a67d200c7ff50008cb131a" start="20261218031743 +0000" stop="20261218041414 +0000">
+        <title>Star Trek: Deep Space Nine: „Q“- Unerwünscht</title>
+        <desc>Als die geschäftstüchtige Archäologin Vash und ihr Freund Q mitsamt archäologischer Artefakte auf DS9 auftauchen, gibt es plötzlich heftige Energieausfälle auf der Station.</desc>
+        <icon src="https://images.pluto.tv/series/65cf176892556900136d78ac/tile_1793034361518.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="65a67d200c7ff50008cb131a" start="20261218041414 +0000" stop="20261218051033 +0000">
+        <title>Star Trek: Deep Space Nine: Der Fall „Dax“</title>
+        <desc>Jadzia Dax soll vor drei Jahrzehnten in der Gestalt von Curzon Dax den Vater von Eilon Tandro ermordet haben. Nun soll ihr deshalb der Prozess gemacht werden.</desc>
+        <icon src="https://images.pluto.tv/series/65cf176892556900136d78ac/tile_1793034361518.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="66337de656fc840008ff7a65" start="20261218005733 +0000" stop="20261218023733 +0000">
+        <title>Eurotrip unzensiert!</title>
+        <desc>Europa wird nie wieder dasselbe sein, nachdem Scotty Thomas und seine Freunde sie im Express zum Exzess mitgenommen haben!</desc>
+        <icon src="https://images.pluto.tv/series/6076a7358119a5001a73f176/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="66337de656fc840008ff7a65" start="20261218023733 +0000" stop="20261218041533 +0000">
+        <title>American High School</title>
+        <desc>Jetzt wird’s heiß im Klassensaal! Gerade hat die letzte Woche für den Abschlussjahrgang der American High School begonnen und schon drehen nicht nur die Teens sondern auch das Lehrpersonal richtig auf...</desc>
+        <icon src="https://images.pluto.tv/series/5dfbef6a64f3f5aa1ae4cb13/tile_1779001362184.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="66337de656fc840008ff7a65" start="20261218041533 +0000" stop="20261218061554 +0000">
+        <title>Barbershop</title>
+        <desc>Möchtegern-Unternehmer Calvin verkauft den familieneigenen Friseursalon kurzerhand an einen zwielichtigen Kredithai. Bald merkt er, wie wichtig der Laden für die ganze Nachbarschaft ist – doch ihn zurückzubekommen wird eine haarige Angelegenheit.</desc>
+        <icon src="https://images.pluto.tv/series/6abe4f7b73415cc4ae449e3d/tile_1790857084236.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="663a163f8ea5560008a3f234" start="20261218002500 +0000" stop="20261218011300 +0000">
         <title>Andromeda</title>
-        <desc>no info available</desc>
-        <icon src="https://images.pluto.tv/channels/663a163f8ea5560008a3f234/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
+        <desc>Tyr eilt zu einer einst geretteten Geliebten, die ihr Ex nun töten will.</desc>
+        <icon src="https://images.pluto.tv/series/6b19a9f55c74a125badf31d3/tile_1796844022225.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="677fafd91da79bfe4fb0b4ec" start="20261218010000 +0000" stop="20261218050000 +0000">
-        <title>Quantum Leap</title>
-        <desc>no info available</desc>
-        <icon src="https://images.pluto.tv/channels/677fafd91da79bfe4fb0b4ec/featuredImage_1770397003859.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
+    <programme channel="663a163f8ea5560008a3f234" start="20261218011300 +0000" stop="20261218020100 +0000">
+        <title>Andromeda</title>
+        <desc>In einer anderen Zeitlinie will Gaheris Rhade das Commonwealth erneuern.</desc>
+        <icon src="https://images.pluto.tv/series/6b19a9f55c74a125badf31d3/tile_1796844022225.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="677fb078a4af36ad50111032" start="20261218010000 +0000" stop="20261218050000 +0000">
-        <title>Die Sieben-Millionen-Dollar-Frau</title>
-        <desc>no info available</desc>
-        <icon src="https://images.pluto.tv/channels/677fb078a4af36ad50111032/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
+    <programme channel="663a163f8ea5560008a3f234" start="20261218020100 +0000" stop="20261218024900 +0000">
+        <title>Andromeda</title>
+        <desc>Als Rommie plötzlich verschwindet, kämpft Dylan gegen unsichtbare Feinde.</desc>
+        <icon src="https://images.pluto.tv/series/6b19a9f55c74a125badf31d3/tile_1796844022225.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="67ebc04855de98dc71428538" start="20261218010000 +0000" stop="20261218050000 +0000">
-        <title>Pluto TV Emmanuelle Filme</title>
-        <desc>no info available</desc>
-        <icon src="https://images.pluto.tv/channels/67ebc04855de98dc71428538/featuredImage_1768808619480.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
+    <programme channel="663a163f8ea5560008a3f234" start="20261218024900 +0000" stop="20261218033700 +0000">
+        <title>Andromeda</title>
+        <desc>Die Andromeda wird zerstört, die Crew tot. Trance dreht die Zeit zurück, um das Schicksal zu wenden.</desc>
+        <icon src="https://images.pluto.tv/series/6b19a9f55c74a125badf31d3/tile_1796844022225.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="6824539e1295f98347e95242" start="20261218010000 +0000" stop="20261218050000 +0000">
+    <programme channel="663a163f8ea5560008a3f234" start="20261218033700 +0000" stop="20261218042500 +0000">
+        <title>Andromeda</title>
+        <desc>Dylan und seine Crew sind zur Einweihung des neuen Commonwealth-Raumschiffs 'Crimson Sunrise' geladen.</desc>
+        <icon src="https://images.pluto.tv/series/6b19a9f55c74a125badf31d3/tile_1796844022225.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="663a163f8ea5560008a3f234" start="20261218042500 +0000" stop="20261218051300 +0000">
+        <title>Andromeda</title>
+        <desc>Beka befreit ihre alte Liebe auf Vera und bringt die Crew in große Gefahr.</desc>
+        <icon src="https://images.pluto.tv/series/6b19a9f55c74a125badf31d3/tile_1796844022225.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="677fafd91da79bfe4fb0b4ec" start="20261218001000 +0000" stop="20261218010300 +0000">
+        <title>Zurück in die Vergangenheit</title>
+        <desc>Sam reist in das Jahr 1959 und schlüpft in den Körper des Sängers Davey Parker. Gemeinsam mit seinem Partner Mack MacKay gibt er ein Konzert, doch die beiden werden gefeuert. Die beiden werden zu Auftritten nach Las Vegas eingeladen.</desc>
+        <icon src="https://images.pluto.tv/series/6a446e62925ff998a6736c01/tile_1782869603838.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="677fafd91da79bfe4fb0b4ec" start="20261218010300 +0000" stop="20261218015600 +0000">
+        <title>Zurück in die Vergangenheit</title>
+        <desc>Sam erwacht am 22. Juni 1957 im Körper des Militärpiloten Al "Bingo" Cavalicci. Der Militärstaatsanwalt Commander Dobbs beschuldigt ihn, Marci Riker, die Frau des Commanders, vergewaltigt und anschließend umgebracht zu haben.</desc>
+        <icon src="https://images.pluto.tv/series/6a446e62925ff998a6736c01/tile_1782869603838.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="677fafd91da79bfe4fb0b4ec" start="20261218015600 +0000" stop="20261218025500 +0000">
+        <title>Zurück in die Vergangenheit</title>
+        <desc>Sam muss eine Reihe von Quantensprüngen vollziehen, um das Leben zweier Menschen zu retten. Zunächst landet er in Dallas, Texas, bevor er plötzlich in Atsugi in Japan auftaucht. Er schlüpft in den Körper von Lee Harvey Oswald.</desc>
+        <icon src="https://images.pluto.tv/series/6a446e62925ff998a6736c01/tile_1782869603838.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="677fafd91da79bfe4fb0b4ec" start="20261218025500 +0000" stop="20261218035700 +0000">
+        <title>Zurück in die Vergangenheit</title>
+        <desc>Sam tut sich schwer, Sergeant Lopez vor dem Mordanschlag von Lee Harvey Oswald zu beschützen. Sams Persönlichkeit beginnt sich mit der von Oswald zu vermischen. Nachdem er in Kalifornien und Moskau war, landet er schließlich im Jahr 1963 in Dallas.</desc>
+        <icon src="https://images.pluto.tv/series/6a446e62925ff998a6736c01/tile_1782869603838.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="677fafd91da79bfe4fb0b4ec" start="20261218035700 +0000" stop="20261218050000 +0000">
+        <title>Zurück in die Vergangenheit</title>
+        <desc>Sam schlüpft in die Identität des Seemanns Nikos Stathatos und schwimmt mitten in der Ägäis. Dort muss er das Leben der verwöhnten Vanessa Foster retten, die zu ertrinken droht. Ihr Boot ist mitten auf dem Meer explodiert.</desc>
+        <icon src="https://images.pluto.tv/series/6a446e62925ff998a6736c01/tile_1782869603838.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="677fafd91da79bfe4fb0b4ec" start="20261218050000 +0000" stop="20261218055200 +0000">
+        <title>Zurück in die Vergangenheit</title>
+        <desc>Sam schlüpft im August 1968 in den Körper von Ron Miller, der im Krieg seine Beine verloren hat. Trotz dieser Handicaps muss Sam Großes vollbringen. Erst muss er Rons Ehe retten, damit seine drei Söhne geboren werden können.</desc>
+        <icon src="https://images.pluto.tv/series/6a446e62925ff998a6736c01/tile_1782869603838.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="677fb078a4af36ad50111032" start="20261218000900 +0000" stop="20261218010400 +0000">
+        <title>Bionic Woman</title>
+        <desc>Ein älterer Sowjet-Agent, den man für tot gehalten hatte, bedroht die Sicherheit der USA.</desc>
+        <icon src="https://images.pluto.tv/series/69a19d3f390140d1aa5fa342/tile_1772199232666.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="677fb078a4af36ad50111032" start="20261218010400 +0000" stop="20261218015900 +0000">
+        <title>The Bionic Woman</title>
+        <desc>Jaime trifft im College einen Computerfreak, um herauszufinden, wer OSI bestohlen hat.</desc>
+        <icon src="https://images.pluto.tv/series/680ba43a30b839eca529c4e9/tile_1745593486101.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="677fb078a4af36ad50111032" start="20261218015900 +0000" stop="20261218025100 +0000">
+        <title>Bionic Woman</title>
+        <desc>Jaime und Chris werden zusammen mit einem außerirdischen Botschafter in einer unterirdischen Pyramide eingeschlossen. Eine Befreiung scheint unmöglich. Obendrein verkündet der Außerirdische, dass der Erde die Vernichtung droht.</desc>
+        <icon src="https://images.pluto.tv/series/69a19d3f390140d1aa5fa342/tile_1772199232666.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="677fb078a4af36ad50111032" start="20261218025100 +0000" stop="20261218035500 +0000">
+        <title>Bionic Woman</title>
+        <desc>Jaime wurde vergiftet. Wenn Chris und Max nicht bald das Gegenmittel finden, wird sie sterben.</desc>
+        <icon src="https://images.pluto.tv/series/69a19d3f390140d1aa5fa342/tile_1772199232666.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="677fb078a4af36ad50111032" start="20261218035500 +0000" stop="20261218050000 +0000">
+        <title>The Bionic Woman</title>
+        <desc>Während er an einem Projekt zur Verfolgung von Ufos arbeitet, wird Dr. Wells entführt.</desc>
+        <icon src="https://images.pluto.tv/series/680ba43a30b839eca529c4e9/tile_1745593486101.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="677fb078a4af36ad50111032" start="20261218050000 +0000" stop="20261218055200 +0000">
+        <title>The Bionic Woman</title>
+        <desc>Der Geist der amerikanischen Ureinwohner kämpft darum, Jamie vor einer tödlichen Waffe zu retten.</desc>
+        <icon src="https://images.pluto.tv/series/680ba43a30b839eca529c4e9/tile_1745593486101.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="67ebc04855de98dc71428538" start="20261218000152 +0000" stop="20261218012545 +0000">
+        <title>Emanuelle - Zärtlich und schamlos</title>
+        <desc>Die berühmte Pianistin Emanuelle leidet unter Alpträumen und wird tot am Fuß der Klippen gefunden. Ihr Psychiater Dreville vermutet Mord und ermittelt. Dabei kommt ihr Doppelleben mit zahlreichen Affären ans Licht.</desc>
+        <icon src="https://images.pluto.tv/series/6ab7b0f573415cc4ae6bcfbb/tile_1790621324825.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="67ebc04855de98dc71428538" start="20261218012545 +0000" stop="20261218030058 +0000">
+        <title>Emmanuelle in Venedig</title>
+        <desc>Die reiche Witwe Anais lebt mit ihrer Schwiegermutter Penelope und Magd Maria in Venedig. Durch Emmanuelles Zauberparfüm entfacht in Anais ein Verlangen nach Maria. Emmanuelle hilft auch Penelope, die bei einem Indien-Ausflug ein Wiedersehen erlebt.</desc>
+        <icon src="https://images.pluto.tv/series/690dbe926fe1b6a13d7a3aca/tile_1762508438201.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="67ebc04855de98dc71428538" start="20261218030058 +0000" stop="20261218043901 +0000">
+        <title>Emanuelle im Sex-Rausch</title>
+        <desc>Ein internationales Supermodel befindet sich in einer psychiatrischen Klinik, und ihr Psychiater versucht, die traumatischen Erlebnisse aus ihrer Vergangenheit herauszufinden, die sie dorthin gebracht haben.</desc>
+        <icon src="https://images.pluto.tv/series/68aec20b9889a990edc9f907/tile_1756402454680.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="67ebc04855de98dc71428538" start="20261218043901 +0000" stop="20261218044901 +0000">
+        <title>Pluto TV Emmanuelle Filme  - Daytime Card</title>
+        <desc>Self-determined and sensual, the young Emmanuelle experiences exciting adventures in all corners of the world, reflects on love, and gives free rein to her lust and passion.</desc>
+        <icon src="https://images.pluto.tv/series/697375fca060d9fa6c60c7fd/tile_1769174550668.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="67ebc04855de98dc71428538" start="20261218044901 +0000" stop="20261218045901 +0000">
+        <title>Pluto TV Emmanuelle Filme  - Daytime Card</title>
+        <desc>Self-determined and sensual, the young Emmanuelle experiences exciting adventures in all corners of the world, reflects on love, and gives free rein to her lust and passion.</desc>
+        <icon src="https://images.pluto.tv/series/697375fca060d9fa6c60c7fd/tile_1769174550668.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="67ebc04855de98dc71428538" start="20261218045901 +0000" stop="20261218050001 +0000">
+        <title>Pluto TV Emmanuelle Filme  - Daytime Card</title>
+        <desc>Self-determined and sensual, the young Emmanuelle experiences exciting adventures in all corners of the world, reflects on love, and gives free rein to her lust and passion.</desc>
+        <icon src="https://images.pluto.tv/series/697375fca060d9fa6c60c7fd/tile_1769174550668.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6824539e1295f98347e95242" start="20261218003316 +0000" stop="20261218010016 +0000">
         <title>Missions</title>
-        <desc>no info available</desc>
-        <icon src="https://images.pluto.tv/channels/6824539e1295f98347e95242/featuredImage_1756201078594.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
+        <desc>Komarov offenbart gegenüber Jeanne, dass Goldstein sie nicht belogen hat. Derweil reist die Besatzung durch ein mysteriöses Portal inmitten der marsianischen Kraterlandschaft. Auf der anderen Seite angekommen, wartet eine Entscheidung auf sie...</desc>
+        <icon src="https://images.pluto.tv/series/68b5868affda357d9d845f62/tile_1768238281860.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="688734b9035d6ef9c34aac16" start="20261218010000 +0000" stop="20261218050000 +0000">
+    <programme channel="6824539e1295f98347e95242" start="20261218010016 +0000" stop="20261218012747 +0000">
+        <title>Missions</title>
+        <desc>Die abenteuerliche Reise auf dem Mars geht weiter: In einem seltsamen Wald entdecken die Besatzungsmitglieder der Nausicäa Spuren von Leben. William Meyer entscheidet, Sam zurück zum Raumschiff zu schicken.</desc>
+        <icon src="https://images.pluto.tv/series/68b5868affda357d9d845f62/tile_1768238281860.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6824539e1295f98347e95242" start="20261218012747 +0000" stop="20261218015439 +0000">
+        <title>Missions</title>
+        <desc>William Meyer, ein Schweizer Milliardär, stellt eine Crew zusammen, die mit einer von ihm finanzierten, europäischen Marsmission als erste Menschen den Mars betreten sollen...</desc>
+        <icon src="https://images.pluto.tv/series/68b5868affda357d9d845f62/tile_1768238281860.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6824539e1295f98347e95242" start="20261218015439 +0000" stop="20261218022126 +0000">
+        <title>Missions</title>
+        <desc>Sam und Alan beschäftigen sich mit der Frage nach dem Ursprung des Portals, durch das sie gereist sind. Jeanne ist derweil festentschlossen, auf die Erde zurückzukehren. Doch bevor sie ihre Reise antreten kann, muss sie sich noch auf eine Suche begeben...</desc>
+        <icon src="https://images.pluto.tv/series/68b5868affda357d9d845f62/tile_1768238281860.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6824539e1295f98347e95242" start="20261218022126 +0000" stop="20261218024734 +0000">
+        <title>Missions</title>
+        <desc>Es kommt zum ultimativen Showdown als die Besatzung in eine böse Falle tappt. Auch, wenn schon alles verloren scheint, muss sie sich dieser Herausforderung stellen. Doch gelingt es der Crew am Ende, den Feind zu besiegen und zurück zu Erde zu kehren?</desc>
+        <icon src="https://images.pluto.tv/series/68b5868affda357d9d845f62/tile_1768238281860.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6824539e1295f98347e95242" start="20261218024734 +0000" stop="20261218032034 +0000">
+        <title>Missions</title>
+        <desc>Peter ist berührt von seinem Treffen mit Sam und begreift schließlich, dass dieser die Wahrheit sagt. Im Vertrauen verrät ihm Samuel ein letztes Geheimnis. Diese Enthüllung führt Peter zu einer Untersuchung, die er sich nicht hätte vorstellen können...</desc>
+        <icon src="https://images.pluto.tv/series/68b5868affda357d9d845f62/tile_1768238281860.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6824539e1295f98347e95242" start="20261218032034 +0000" stop="20261218035112 +0000">
+        <title>Missions</title>
+        <desc>Samuel Becker ist seit seiner Rückkehr zur Erde ein Gefangener und wiederholt immer wieder die gleiche Geschichte: Er ist vom Mars zurückgekehrt. Jedoch glaubt ihm niemand, da noch nie jemand auf dem Mars war...</desc>
+        <icon src="https://images.pluto.tv/series/68b5868affda357d9d845f62/tile_1768238281860.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6824539e1295f98347e95242" start="20261218035112 +0000" stop="20261218041958 +0000">
+        <title>Missions</title>
+        <desc>Peter kommt mit jedem Mitglied der besagten Marsmission in Kontakt. Er findet heraus, dass Jeanne der Schlüssel zum Geheimnis ist. Sie bittet eine italienische Psychologin um Hilfe...</desc>
+        <icon src="https://images.pluto.tv/series/68b5868affda357d9d845f62/tile_1768238281860.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6824539e1295f98347e95242" start="20261218041958 +0000" stop="20261218044717 +0000">
+        <title>Missions</title>
+        <desc>Peter konfrontiert Adrian mit dem Attentat, dessen Opfer er zu sein glaubt. Alice geht zu ihrem Vater, um ihn über ein Geheimnis voller Konsequenzen zu befragen...</desc>
+        <icon src="https://images.pluto.tv/series/68b5868affda357d9d845f62/tile_1768238281860.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6824539e1295f98347e95242" start="20261218044717 +0000" stop="20261218051602 +0000">
+        <title>Missions</title>
+        <desc>Besatzungsmitglied Jeanne steckt in einer misslichen Lage und wird dabei von den Erinnerungen an ihren Vater überwältigt. Im Moskau der 1960er Jahre erzählt man Vladimir Komarov, dass die Soyouz Mission zum Scheitern verurteilt ist.</desc>
+        <icon src="https://images.pluto.tv/series/68b5868affda357d9d845f62/tile_1768238281860.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="688734b9035d6ef9c34aac16" start="20261218001053 +0000" stop="20261218010611 +0000">
         <title>Die fliegenden Ärzte</title>
-        <desc>no info available</desc>
-        <icon src="https://images.pluto.tv/channels/688734b9035d6ef9c34aac16/featuredImage_1758284322985.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
+        <desc>David lernt den Opalminen-Besitzer Dan kennen. Dan leidet stark unter Asthma. David vermutet eine Allergie gegen eine Substanz in der Mine. Als Dans mit seinem ehemaligen Partner in heftigen Streit gerät, beginnt die Mine einzustürzen...</desc>
+        <icon src="https://images.pluto.tv/series/68ca934883275eb994e179d5/tile_1775116081181.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="68ad90673efb41cd97c95825" start="20261218010000 +0000" stop="20261218050000 +0000">
-        <title>The Outer Limits</title>
-        <desc>no info available</desc>
-        <icon src="https://images.pluto.tv/channels/68ad90673efb41cd97c95825/featuredImage_1768464264146.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
+    <programme channel="688734b9035d6ef9c34aac16" start="20261218010611 +0000" stop="20261218020150 +0000">
+        <title>Die fliegenden Ärzte</title>
+        <desc>Die 16jährige Kim läuft ihrer Mutter davon, weil sie Dr. Callaghan auf seiner Sprechstunden-Tour begleiten will. Eine nervenaufreibende Suchaktion beginnt. Mrs Rowland muss einsehen, das ihre Tochter schwere psychische Probleme hat.</desc>
+        <icon src="https://images.pluto.tv/series/68ca934883275eb994e179d5/tile_1775116081181.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="68d27437e6767bdeb23f0336" start="20261218010000 +0000" stop="20261218050000 +0000">
+    <programme channel="688734b9035d6ef9c34aac16" start="20261218020150 +0000" stop="20261218025709 +0000">
+        <title>Die fliegenden Ärzte</title>
+        <desc>Rex ist unheilbar krank und möchte, bevor er stirbt, seinen Sohn Tim für das Outback begeistern. Ein Unfall verschärft die Situation, doch erst durch die Bekanntschaft mit Rex' alten Freunden  Di und Ellie lässt Tim langsam nachdenken.</desc>
+        <icon src="https://images.pluto.tv/series/68ca934883275eb994e179d5/tile_1775116081181.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="688734b9035d6ef9c34aac16" start="20261218025709 +0000" stop="20261218035229 +0000">
+        <title>Die fliegenden Ärzte</title>
+        <desc>Als Einsiedler Billy mit einer Gehirnerschütterung eingeliefert wird, stellen die Ärzte ein Herzleiden fest, das sofort operiert werden muss. Billy lehnt den Eingriff ab. Er flieht sogar aus dem Krankenhaus. Da taucht seine Tochter Lou auf.</desc>
+        <icon src="https://images.pluto.tv/series/68ca934883275eb994e179d5/tile_1775116081181.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="688734b9035d6ef9c34aac16" start="20261218035229 +0000" stop="20261218044754 +0000">
+        <title>Die fliegenden Ärzte</title>
+        <desc>Nick und Annie finden zwei Leichen, bei denen es sich offenbar um das verschwundene Ehepar Jordan handelt. Als dessen Sohn Michael zur Beerdigung kommt, bricht er zusammen. Offenbar leidet er unter mehr, als nur dem Tod seiner Eltern.</desc>
+        <icon src="https://images.pluto.tv/series/68ca934883275eb994e179d5/tile_1775116081181.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="688734b9035d6ef9c34aac16" start="20261218044754 +0000" stop="20261218054301 +0000">
+        <title>Die fliegenden Ärzte</title>
+        <desc>Die schwangere Mandy lebt bei John und Pam Sinclair und deren Baby. Als Chris feststellt, dass Mandys Schwangerschaft offensichtlich nur eingebildet ist, fährt sie in einer Kurzschluss-Reaktion mit John und Pams Baby davon...</desc>
+        <icon src="https://images.pluto.tv/series/68ca934883275eb994e179d5/tile_1775116081181.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="68ad90673efb41cd97c95825" start="20261218003019 +0000" stop="20261218012247 +0000">
+        <title>Outer Limits – Die unbekannte Dimension</title>
+        <desc>Ein Vermittler (Brett Cullen) will herausfinden, warum ein wütender Student damit droht, eine Bombe explodieren zu lassen. Kann er gestoppt werden?</desc>
+        <icon src="https://images.pluto.tv/series/69a54a884b1996b7d1c8f00a/tile_1781506801669.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="68ad90673efb41cd97c95825" start="20261218012247 +0000" stop="20261218021510 +0000">
+        <title>Outer Limits – Die unbekannte Dimension</title>
+        <desc>Einen Mann (Arye Gross) lähmen Bilder aus der Vergangenheit. Eine Behandlung hilft, aber um geheilt zu werden, muss er die Wahrheit herausfinden.</desc>
+        <icon src="https://images.pluto.tv/series/69a54a884b1996b7d1c8f00a/tile_1781506801669.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="68ad90673efb41cd97c95825" start="20261218021510 +0000" stop="20261218030738 +0000">
+        <title>Outer Limits – Die unbekannte Dimension</title>
+        <desc>Als der einzige Überlebende (C. Thomas Howell) eines Absturzes auf der Venus gerettet wird, passiert Seltsames. Ist der Preis des Überlebens zu hoch?</desc>
+        <icon src="https://images.pluto.tv/series/69a54a884b1996b7d1c8f00a/tile_1781506801669.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="68ad90673efb41cd97c95825" start="20261218030738 +0000" stop="20261218040006 +0000">
+        <title>Outer Limits – Die unbekannte Dimension</title>
+        <desc>Ein Vermittler (Brett Cullen) will herausfinden, warum ein wütender Student damit droht, eine Bombe explodieren zu lassen. Kann er gestoppt werden?</desc>
+        <icon src="https://images.pluto.tv/series/69a54a884b1996b7d1c8f00a/tile_1781506801669.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="68ad90673efb41cd97c95825" start="20261218040006 +0000" stop="20261218041306 +0000">
+        <title>Streame Outer Limits im On Demand Bereich</title>
+        <desc>Bereit für das Unbekannte? Für eine neue Erfahrung, die alles infrage stellen könnte? Denn hinter der vertrauten Realität lauert das Unfassbare. Überschreite die Grenze in eine Welt jenseits aller Vorstellungskraft: Die Unbekannte Dimension.</desc>
+        <icon src="https://images.pluto.tv/series/69a9978e17a296e450ca0c69/tile_1772722063275.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="68ad90673efb41cd97c95825" start="20261218041306 +0000" stop="20261218042506 +0000">
+        <title>Streame Outer Limits im On Demand Bereich</title>
+        <desc>Bereit für das Unbekannte? Für eine neue Erfahrung, die alles infrage stellen könnte? Denn hinter der vertrauten Realität lauert das Unfassbare. Überschreite die Grenze in eine Welt jenseits aller Vorstellungskraft: Die Unbekannte Dimension.</desc>
+        <icon src="https://images.pluto.tv/series/69a9978e17a296e450ca0c69/tile_1772722063275.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="68ad90673efb41cd97c95825" start="20261218042506 +0000" stop="20261218051736 +0000">
+        <title>Outer Limits – Die unbekannte Dimension</title>
+        <desc>Eine aussterbende Rasse von Aliens kommt auf die Erde, um ihr Schicksal aufzuhalten … durch die Reanimation menschlicher Leichen. Geht es um mehr?</desc>
+        <icon src="https://images.pluto.tv/series/69a54a884b1996b7d1c8f00a/tile_1781506801669.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="68d27437e6767bdeb23f0336" start="20261218005820 +0000" stop="20261218013003 +0000">
         <title>Gigolos</title>
-        <desc>no info available</desc>
-        <icon src="https://images.pluto.tv/channels/68d27437e6767bdeb23f0336/featuredImage_1758705599585.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
+        <desc>SHOWTIME® präsentiert GIGOLOS, eine provokante Reality-Serie über fünf Männer in Las Vegas, die als High-End-Escorts arbeiten und ihr Leben zwischen Liebe, Freundschaft und den Erwartungen anspruchsvoller Kundinnen meistern.</desc>
+        <icon src="https://images.pluto.tv/series/69524e53b259a78ff06ffe43/tile_1767001690509.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="69492467ae33e24d916e56cf" start="20261218010000 +0000" stop="20261218050000 +0000">
-        <title>Pluto TV Star Trek: Animation</title>
-        <desc>no info available</desc>
-        <icon src="https://images.pluto.tv/channels/69492467ae33e24d916e56cf/featuredImage_1770896970638.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
+    <programme channel="68d27437e6767bdeb23f0336" start="20261218013003 +0000" stop="20261218020230 +0000">
+        <title>Gigolos</title>
+        <desc>SHOWTIME® präsentiert GIGOLOS, eine provokante Reality-Serie über fünf Männer in Las Vegas, die als High-End-Escorts arbeiten und ihr Leben zwischen Liebe, Freundschaft und den Erwartungen anspruchsvoller Kundinnen meistern.</desc>
+        <icon src="https://images.pluto.tv/series/69524e53b259a78ff06ffe43/tile_1767001690509.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="69b01641a9b840a456a11c18" start="20261218010000 +0000" stop="20261218050000 +0000">
+    <programme channel="68d27437e6767bdeb23f0336" start="20261218020230 +0000" stop="20261218023407 +0000">
+        <title>Gigolos</title>
+        <desc>SHOWTIME® präsentiert GIGOLOS, eine provokante Reality-Serie über fünf Männer in Las Vegas, die als High-End-Escorts arbeiten und ihr Leben zwischen Liebe, Freundschaft und den Erwartungen anspruchsvoller Kundinnen meistern.</desc>
+        <icon src="https://images.pluto.tv/series/69524e53b259a78ff06ffe43/tile_1767001690509.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="68d27437e6767bdeb23f0336" start="20261218023407 +0000" stop="20261218030553 +0000">
+        <title>Gigolos</title>
+        <desc>SHOWTIME® präsentiert GIGOLOS, eine provokante Reality-Serie über fünf Männer in Las Vegas, die als High-End-Escorts arbeiten und ihr Leben zwischen Liebe, Freundschaft und den Erwartungen anspruchsvoller Kundinnen meistern.</desc>
+        <icon src="https://images.pluto.tv/series/69524e53b259a78ff06ffe43/tile_1767001690509.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="68d27437e6767bdeb23f0336" start="20261218030553 +0000" stop="20261218033959 +0000">
+        <title>Gigolos</title>
+        <desc>SHOWTIME® präsentiert GIGOLOS, eine provokante Reality-Serie über fünf Männer in Las Vegas, die als High-End-Escorts arbeiten und ihr Leben zwischen Liebe, Freundschaft und den Erwartungen anspruchsvoller Kundinnen meistern.</desc>
+        <icon src="https://images.pluto.tv/series/69524e53b259a78ff06ffe43/tile_1767001690509.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="68d27437e6767bdeb23f0336" start="20261218033959 +0000" stop="20261218041456 +0000">
+        <title>Gigolos</title>
+        <desc>SHOWTIME® präsentiert GIGOLOS, eine provokante Reality-Serie über fünf Männer in Las Vegas, die als High-End-Escorts arbeiten und ihr Leben zwischen Liebe, Freundschaft und den Erwartungen anspruchsvoller Kundinnen meistern.</desc>
+        <icon src="https://images.pluto.tv/series/69524e53b259a78ff06ffe43/tile_1767001690509.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="68d27437e6767bdeb23f0336" start="20261218041456 +0000" stop="20261218045021 +0000">
+        <title>Gigolos</title>
+        <desc>SHOWTIME® präsentiert GIGOLOS, eine provokante Reality-Serie über fünf Männer in Las Vegas, die als High-End-Escorts arbeiten und ihr Leben zwischen Liebe, Freundschaft und den Erwartungen anspruchsvoller Kundinnen meistern.</desc>
+        <icon src="https://images.pluto.tv/series/69524e53b259a78ff06ffe43/tile_1767001690509.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="68d27437e6767bdeb23f0336" start="20261218045021 +0000" stop="20261218050021 +0000">
+        <title>Gigolos</title>
+        <desc>Lust auf ein Date mit Nick? Oder doch lieber Jimmy? Was ist mit Brace, Steven oder Vin? Du kannst dich nicht entscheiden? Musst du auch nicht – hier kannst du sie alle haben. Begleite die fünf Gigolos durch ihren prickelnden Alltag.</desc>
+        <icon src="https://images.pluto.tv/series/69787dc2644861a57cf77b14/tile_1769504195258.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="69492467ae33e24d916e56cf" start="20261218005032 +0000" stop="20261218011927 +0000">
+        <title>Star Trek: Lower Decks</title>
+        <desc>Tendi erhält einen Spezialauftrag von Dr. T'Ana und bittet Mariner um Hilfe. Auf der USS Cerritos versucht Rutherford, einem Geheimnis der Brückencrew auf die Spur zu kommen.</desc>
+        <icon src="https://images.pluto.tv/series/6970e22351ef20e55565c17b/tile_1773855765118.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="69492467ae33e24d916e56cf" start="20261218011927 +0000" stop="20261218014823 +0000">
+        <title>Star Trek: Lower Decks: Viel Lärm um Boimler</title>
+        <desc>Mariner versucht, ihre beste Freundin von der Sternenflotten-Akademie zu beeindrucken, die jetzt Captain ist. Boimler wird auf ein medizinisches Schiff der Sternenflotte geschickt, nachdem er durch einen Transporterunfall "außer Phase" gerät.</desc>
+        <icon src="https://images.pluto.tv/series/6970e22351ef20e55565c17b/tile_1773855765118.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="69492467ae33e24d916e56cf" start="20261218014823 +0000" stop="20261218021703 +0000">
+        <title>Star Trek: Lower Decks: Veritas</title>
+        <desc>Mariner, Boimler, Tendi und Rutherford werden von Aliens überrascht, die sie zwingen, über eine Reihe scheinbar unzusammenhängender Ereignisse auszusagen.</desc>
+        <icon src="https://images.pluto.tv/series/6970e22351ef20e55565c17b/tile_1773855765118.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="69492467ae33e24d916e56cf" start="20261218021703 +0000" stop="20261218024718 +0000">
+        <title>Star Trek: Lower Decks</title>
+        <desc>Mariner nutzt Boimlers Holodeck-Programm, um sich selbst als Bösewichtin in einem Film im Stil von Lower Decks darzustellen.</desc>
+        <icon src="https://images.pluto.tv/series/6970e22351ef20e55565c17b/tile_1773855765118.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="69492467ae33e24d916e56cf" start="20261218024718 +0000" stop="20261218031859 +0000">
+        <title>Star Trek: Lower Decks</title>
+        <desc>Staffelfinale. Die USS Cerritos trifft auf einen bekannten Gegner. Tendi hilft einer strauchelnden Rekrutin, sich zurechtzufinden.</desc>
+        <icon src="https://images.pluto.tv/series/6970e22351ef20e55565c17b/tile_1773855765118.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="69492467ae33e24d916e56cf" start="20261218031859 +0000" stop="20261218034731 +0000">
+        <title>Star Trek: Lower Decks</title>
+        <desc>Staffel-Premiere. Ungefähr drei Monate nach den Ereignissen von Staffel Eins wird die USS Cerritos auf eine Mission entsandt, die zu einer Begegnung mit "seltsamen Energien" führt.</desc>
+        <icon src="https://images.pluto.tv/series/6970e22351ef20e55565c17b/tile_1773855765118.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="69492467ae33e24d916e56cf" start="20261218034731 +0000" stop="20261218041551 +0000">
+        <title>Star Trek: Lower Decks</title>
+        <desc>Unsere Unterdeckler werden nicht warm mit Ensign Jet Manhaver, der Boimlers Kojen- und Schichtnachfolger wird. Währenddessen erhaschen wir einen Einblick in Boimlers Leben auf der USS Titan, das aufregender ausfällt als erwartet.</desc>
+        <icon src="https://images.pluto.tv/series/6970e22351ef20e55565c17b/tile_1773855765118.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="69492467ae33e24d916e56cf" start="20261218041551 +0000" stop="20261218044446 +0000">
+        <title>Star Trek: Lower Decks</title>
+        <desc>Tendi erhält einen Spezialauftrag von Dr. T'Ana und bittet Mariner um Hilfe. Auf der USS Cerritos versucht Rutherford, einem Geheimnis der Brückencrew auf die Spur zu kommen.</desc>
+        <icon src="https://images.pluto.tv/series/6970e22351ef20e55565c17b/tile_1773855765118.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="69492467ae33e24d916e56cf" start="20261218044446 +0000" stop="20261218051146 +0000">
+        <title>Die Enterprise: Die Zeitfalle</title>
+        <desc>Die Enterprise und ein klingonisches Schiff müssen sich zusammentun, um aus einem Taschenuniversum zu entkommen, in dem Raumschiffe seit Jahrhunderten gefangen sind.</desc>
+        <icon src="https://images.pluto.tv/series/63ecbc9b2fc234001307df89/tile_1787004734025.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="69b01641a9b840a456a11c18" start="20261218002652 +0000" stop="20261218012329 +0000">
         <title>Schlosshotel Orth</title>
-        <desc>no info available</desc>
-        <icon src="https://images.pluto.tv/channels/69b01641a9b840a456a11c18/featuredImage_1775134475322.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
+        <desc>Sissy liegt im Koma. Wenzel organisiert die erste öffentliche Lesung eines berüchtigten Krimi-Autors. Doch plötzlich verschwindet dieser spurlos.</desc>
+        <icon src="https://images.pluto.tv/series/6985fc50794825e3ae2b5936/tile_1770388560970.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="69b0167477cdde1f05c8a625" start="20261218010000 +0000" stop="20261218050000 +0000">
+    <programme channel="69b01641a9b840a456a11c18" start="20261218012329 +0000" stop="20261218022000 +0000">
+        <title>Schlosshotel Orth</title>
+        <desc>Sissys Zustand bleibt unverändert, weshalb Georg eine neue Ärztin aufsucht. Dr. Tillmann erklärt sich tatsächlich bereit, Sissy erneut zu operieren.</desc>
+        <icon src="https://images.pluto.tv/series/6985fc50794825e3ae2b5936/tile_1770388560970.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="69b01641a9b840a456a11c18" start="20261218022000 +0000" stop="20261218031637 +0000">
+        <title>Schlosshotel Orth</title>
+        <desc>Sissy ist endlich aus dem Koma erwacht. Doch sie ist noch nicht ansprechbar und möglicherweise gelähmt. Eine schwierige Situation für Georg.</desc>
+        <icon src="https://images.pluto.tv/series/6985fc50794825e3ae2b5936/tile_1770388560970.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="69b01641a9b840a456a11c18" start="20261218031637 +0000" stop="20261218041300 +0000">
+        <title>Schlosshotel Orth</title>
+        <desc>Georg leidet unter den Folgen von Sissys Unfall. Und im Schlosshotel herrscht sowohl bei den Mitarbeitern als auch bei einigen Gästen Gefühlschaos.</desc>
+        <icon src="https://images.pluto.tv/series/6985fc50794825e3ae2b5936/tile_1770388560970.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="69b01641a9b840a456a11c18" start="20261218041300 +0000" stop="20261218050918 +0000">
+        <title>Schlosshotel Orth</title>
+        <desc>Eva kommt mit ihrer Tochter Lilo ins Hotel. Franzl findet sofort Gefallen an ihr. Lilo verwickelt ihn direkt in eine aufregende Kriminalgeschichte.</desc>
+        <icon src="https://images.pluto.tv/series/6985fc50794825e3ae2b5936/tile_1770388560970.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="69b0167477cdde1f05c8a625" start="20261218003742 +0000" stop="20261218013422 +0000">
         <title>Der Bergdoktor</title>
-        <desc>no info available</desc>
-        <icon src="https://images.pluto.tv/channels/69b0167477cdde1f05c8a625/featuredImage_1777303231853.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
+        <desc>Sabina willigt endlich ein, Thomas zu heiraten. Sie will eine kleine Hochzeit im engsten Kreis. Doch Traudl, Franzi und Rica planen ein rauschendes Fest. Da wacht Thomas Morgens mit hohem Fieber auf. Und das ist nicht das einzige Hindernis</desc>
+        <icon src="https://images.pluto.tv/series/69fc69a84c1064447f1270e2/tile_1778149802059.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="69b14863dd687227e1e4b6b2" start="20261218010000 +0000" stop="20261218050000 +0000">
-        <title>Seaquest</title>
-        <desc>no info available</desc>
-        <icon src="https://images.pluto.tv/channels/69b14863dd687227e1e4b6b2/featuredImage_1774343171601.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
+    <programme channel="69b0167477cdde1f05c8a625" start="20261218013422 +0000" stop="20261218023024 +0000">
+        <title>Der Bergdoktor</title>
+        <desc>Graf und Gräfin Brauneck sind glücklich mit ihrem kleinen Sohn und engagieren das junge Kindermädchen Elisabeth. Doch es braut sich ein Unheil zusammen. Die Brauerei steht kurz vor dem finanziellen Ruin Markus' Bruder Ludwig taucht auf…</desc>
+        <icon src="https://images.pluto.tv/series/69fc69a84c1064447f1270e2/tile_1778149802059.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="6a3160eae022927e1c9eb429" start="20261218010000 +0000" stop="20261218050000 +0000">
-        <title>Pluto TV Star Trek: Picards Scharfsinn</title>
-        <desc>no info available</desc>
-        <icon src="https://images.pluto.tv/channels/6a3160eae022927e1c9eb429/featuredImage_1785149206402.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
+    <programme channel="69b0167477cdde1f05c8a625" start="20261218023024 +0000" stop="20261218032907 +0000">
+        <title>Der Bergdoktor</title>
+        <desc>Ein Schock für Alexandra! Elisabeth ist mit dem Baby weggelaufen und ein Erpresser fordert dreißig Millionen Schilling Lösegeld. Markus bittet verzweifelt seinen Bruder um Hilfe. Der lässt die Maske der Freundlichkeit fallen.</desc>
+        <icon src="https://images.pluto.tv/series/69fc69a84c1064447f1270e2/tile_1778149802059.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
-    <programme channel="6a43d781500fdfdb6975e97c" start="20261218010000 +0000" stop="20261218050000 +0000">
-        <title>Star Trek: Discovery</title>
-        <desc>no info available</desc>
-        <icon src="https://images.pluto.tv/channels/6a43d781500fdfdb6975e97c/featuredImage_1786036798231.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600"/>
+    <programme channel="69b0167477cdde1f05c8a625" start="20261218032907 +0000" stop="20261218042852 +0000">
+        <title>Der Bergdoktor</title>
+        <desc>In Bürgermeister Angerers Revier geht ein Wilderer um. Trotz seiner Herzprobleme macht sich Angerer auf die Suche nach dem Mann und erleidet prompt einen Herzanfall. Der einzige Mensch, der ihm helfen könnte, ist der Wilderer Paul Ertl.</desc>
+        <icon src="https://images.pluto.tv/series/69fc69a84c1064447f1270e2/tile_1778149802059.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="69b0167477cdde1f05c8a625" start="20261218042852 +0000" stop="20261218052734 +0000">
+        <title>Der Bergdoktor</title>
+        <desc>Gendarm Gilch ist in Nöten. Ein übergenauer Vorgesetzter inspiziert seinen Posten und will ihn frühpensionieren. Gilch steigt deshalb in der Nacht in seine eigene Dienststelle ein und versucht, seine Unterlagen in Ordnung zu bringen.</desc>
+        <icon src="https://images.pluto.tv/series/69fc69a84c1064447f1270e2/tile_1778149802059.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="69b14863dd687227e1e4b6b2" start="20261218005000 +0000" stop="20261218014000 +0000">
+        <title>seaQuest DSV</title>
+        <desc>Die "SeaQuest" erhält erschreckende und unheimliche Nachrichten bezüglich eines Monsters. Tatsächlich entdeckt die Besatzung ein Untier aus der Eiszeit.</desc>
+        <icon src="https://images.pluto.tv/series/69cf7b115791ba8c1351a8aa/tile_1775205138425.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="69b14863dd687227e1e4b6b2" start="20261218014000 +0000" stop="20261218023100 +0000">
+        <title>seaQuest DSV</title>
+        <desc>Während dem Tauchen erspäht Ford eine besondere Erscheinung am Meeresgrund. Ein Riese taucht auf und verschwindet ebenso schnell.</desc>
+        <icon src="https://images.pluto.tv/series/69cf7b115791ba8c1351a8aa/tile_1775205138425.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="69b14863dd687227e1e4b6b2" start="20261218023100 +0000" stop="20261218032000 +0000">
+        <title>seaQuest DSV</title>
+        <desc>Lucas will die Bemannung der "SeaQuest" verlassen, sodass er bei seiner geliebten Sandra bleiben kann. Seine Freunde raten ihm davon ab.</desc>
+        <icon src="https://images.pluto.tv/series/69cf7b115791ba8c1351a8aa/tile_1775205138425.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="69b14863dd687227e1e4b6b2" start="20261218032000 +0000" stop="20261218041100 +0000">
+        <title>seaQuest DSV</title>
+        <desc>Professor Tobias LaConte verfolgt den Einschlag eines Meteoriten in den Ozean. Der Meteorit löst sich in kleine Luftblasen auf, die eine Hülle um die "SeaQuest" formen.</desc>
+        <icon src="https://images.pluto.tv/series/69cf7b115791ba8c1351a8aa/tile_1775205138425.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="69b14863dd687227e1e4b6b2" start="20261218041100 +0000" stop="20261218050000 +0000">
+        <title>seaQuest DSV</title>
+        <desc>Ein gefährlicher Avatar verwendet seine übersinnlichen Kräfte, um Würdenträger auszuschalten. Dies resultiert in einer Verfolgung aller Menschen, die eine ähnliche Begabung besitzen.</desc>
+        <icon src="https://images.pluto.tv/series/69cf7b115791ba8c1351a8aa/tile_1775205138425.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="69b14863dd687227e1e4b6b2" start="20261218050000 +0000" stop="20261218055000 +0000">
+        <title>SeaQuest DSV</title>
+        <desc>Mittlerweile sind zehn Jahre vergangen, seit die seaQuest bei ihrer Mission auf dem Planeten Hybrion verschwand. Plötzlich erscheinen an den verschiedensten Orten auf der Erde Mitglieder der alten Crew und schließlich wird auch das U-Boot gefunden.</desc>
+        <icon src="https://images.pluto.tv/series/69cf7b145791ba8c1351adc9/tile_1792070782521.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6a3160eae022927e1c9eb429" start="20261218004721 +0000" stop="20261218014024 +0000">
+        <title>Star Trek: The Next Generation</title>
+        <desc>Picard reist in die Vergangenheit, Gegenwart und Zukunft, um die Zerstörung der Menschheit durch seine eigenen Taten abzuwenden.</desc>
+        <icon src="https://images.pluto.tv/series/697a0850cd24a9501e1b3b61/tile_1785359161578.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6a3160eae022927e1c9eb429" start="20261218014024 +0000" stop="20261218023357 +0000">
+        <title>Star Trek: The Next Generation</title>
+        <desc>Während die Enterprise auf der Erde gewartet wird, besuchen die Besatzungsmitglieder ihre Familien und Picard tritt seinem eifersüchtigen Bruder gegenüber.</desc>
+        <icon src="https://images.pluto.tv/series/697a0850cd24a9501e1b3b61/tile_1785359161578.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6a3160eae022927e1c9eb429" start="20261218023357 +0000" stop="20261218032731 +0000">
+        <title>Star Trek: The Next Generation</title>
+        <desc>Die Suche nach einem Spion an Bord der Enterprise wird zu einer Hexenjagd, bei der Picard als Verräter dasteht.</desc>
+        <icon src="https://images.pluto.tv/series/697a0850cd24a9501e1b3b61/tile_1785359161578.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6a3160eae022927e1c9eb429" start="20261218032731 +0000" stop="20261218042033 +0000">
+        <title>Star Trek: The Next Generation</title>
+        <desc>Picard und Beverly werden von einer außerirdischen Rasse telepathisch gefangen gehalten, damit sie ihren Gefühlen begegnen, die sie schon immer füreinander hatten.</desc>
+        <icon src="https://images.pluto.tv/series/697a0850cd24a9501e1b3b61/tile_1785359161578.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6a3160eae022927e1c9eb429" start="20261218042033 +0000" stop="20261218051334 +0000">
+        <title>Star Trek: The Next Generation</title>
+        <desc>Riker ist hin- und hergerissen, als sein früherer Commander, der jetzt Admiral ist, ihm befiehlt, den wahren Grund einer riskanten Mission vor Picard zu verheimlichen.</desc>
+        <icon src="https://images.pluto.tv/series/697a0850cd24a9501e1b3b61/tile_1785359161578.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6a43d781500fdfdb6975e97c" start="20261218002614 +0000" stop="20261218012803 +0000">
+        <title>Star Trek: Discovery: Face The Strange</title>
+        <desc>Auf dem Weg zum nächsten Hinweis wird die USS Discovery durch eine geheimnisvolle Waffe sabotiert, und Captain Burnham, Rayner und Stamets sind die einzigen Besatzungsmitglieder, die das Schiff noch rechtzeitig retten können.</desc>
+        <icon src="https://images.pluto.tv/series/616002ca274dc7001a6f547d/tile_1793012041398.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6a43d781500fdfdb6975e97c" start="20261218012803 +0000" stop="20261218023524 +0000">
+        <title>Star Trek: Discovery: Jinaal</title>
+        <desc>Auf Trill müssen Captain Burnham, Book und Culber eine gefährliche Prüfung bestehen, um sich des nächsten Hinweises würdig zu erweisen. Adira freundet sich wieder mit Gray an. Sarus Verlobung mit T'Rina erschwert seinen ersten Tag als Botschafter.</desc>
+        <icon src="https://images.pluto.tv/series/616002ca274dc7001a6f547d/tile_1793012041398.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6a43d781500fdfdb6975e97c" start="20261218023524 +0000" stop="20261218033713 +0000">
+        <title>Star Trek: Discovery: Face The Strange</title>
+        <desc>Auf dem Weg zum nächsten Hinweis wird die USS Discovery durch eine geheimnisvolle Waffe sabotiert, und Captain Burnham, Rayner und Stamets sind die einzigen Besatzungsmitglieder, die das Schiff noch rechtzeitig retten können.</desc>
+        <icon src="https://images.pluto.tv/series/616002ca274dc7001a6f547d/tile_1793012041398.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6a43d781500fdfdb6975e97c" start="20261218033713 +0000" stop="20261218044550 +0000">
+        <title>Star Trek: Discovery: Mirrors</title>
+        <desc>Captain Burnham und Book reisen für den nächsten Hinweis an einen Ort im außerdimensionalen Raum, an dem sich die Macht der Progenitor befindet. Rayner meistert seine erste Mission als Kommandant der USS Discovery, und Culber öffnet sich Tilly.</desc>
+        <icon src="https://images.pluto.tv/series/616002ca274dc7001a6f547d/tile_1793012041398.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6a43d781500fdfdb6975e97c" start="20261218044550 +0000" stop="20261218045550 +0000">
+        <title>beginnt um 20:00 Uhr</title>
+        <desc>Wir schreiben das Jahr 2256 – hundert Jahre nach den Abenteuern von Captain Archer und zehn Jahre vor denen von Captain Kirk. Sternenflottenoffizier Michael Burnham wird in die Ereignisse um den Ausbruch eines interstellaren Krieges gezogen.</desc>
+        <icon src="https://images.pluto.tv/series/6a8c34492cfd341eb57a1e6d/tile_1787573350735.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6a43d781500fdfdb6975e97c" start="20261218045550 +0000" stop="20261218045850 +0000">
+        <title>beginnt um 20:00 Uhr</title>
+        <desc>Wir schreiben das Jahr 2256 – hundert Jahre nach den Abenteuern von Captain Archer und zehn Jahre vor denen von Captain Kirk. Sternenflottenoffizier Michael Burnham wird in die Ereignisse um den Ausbruch eines interstellaren Krieges gezogen.</desc>
+        <icon src="https://images.pluto.tv/series/6a8c34492cfd341eb57a1e6d/tile_1787573350735.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6a43d781500fdfdb6975e97c" start="20261218045850 +0000" stop="20261218052000 +0000">
+        <title>Star Trek: Short Treks: Keine Fragen  &amp;  Ephraim und Dot</title>
+        <desc>Als ein Angriff auf Sternenbasis 28 einen Überraschungshäftling unter die Aufsicht von Cadet Thira Sidhus (Amrit Kaur) bringt, muss sie eine Entscheidung treffen, die ihren Status in der Sternenflotte in Gefahr bringen könnte.</desc>
+        <icon src="https://images.pluto.tv/series/65ae3556debc810013c6aa8a/tile_1790722443794.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="5ad9b8551b95267e225e59c1" start="20261218001102 +0000" stop="20261218011102 +0000">
         <title>Aerial America – Amerika von oben: Hawaii</title>
